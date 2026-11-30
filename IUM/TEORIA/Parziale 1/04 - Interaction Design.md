@@ -109,7 +109,34 @@ Dal basso verso l'alto:
 > "Human activities implicitly **articulate needs**, preferences and design visions. **Artifacts are designed in response**, but inevitably do more than merely respond. Through the course of their adoption and appropriation, **new designs provide new possibilities** for action and interaction. Ultimately, this activity articulates **further human needs**, preferences, and design visions."
 > — J. M. Carroll
 
+**Traduzione (libera):**
+> "Il modo in cui le persone svolgono le loro attività **rivela**, anche senza che lo dicano esplicitamente, i loro bisogni, le loro preferenze e le loro idee su come le cose potrebbero essere. Gli artefatti (cioè i prodotti, le tecnologie) vengono progettati **per rispondere** a questi bisogni, ma inevitabilmente fanno **più che rispondere**: man mano che le persone li adottano e li **fanno propri**, i nuovi prodotti aprono **nuove possibilità** di azione e di interazione. Alla fine, queste nuove attività fanno emergere **altri bisogni**, altre preferenze e altre idee di design."
+
+> [!tip]- Approfondimento – Cosa vuol dire, passo per passo
+> Il diagramma va letto in senso orario, partendo da sinistra:
+>
+> 1. **Task** (*compiti*): le persone svolgono delle attività. Osservandole si capisce cosa serve loro, anche se non lo sanno dire (vedi *Che cosa si intende per bisogni?*).
+> 2. **Requirements** (*requisiti*): dalle attività si ricavano i requisiti.
+> 3. **Design ideas** (*idee di design*): i requisiti diventano idee di soluzione.
+> 4. **Artifacts** (*artefatti*): le idee vengono realizzate in un prodotto.
+> 5. **Adoption and use** (*adozione e uso*): le persone iniziano a usare il prodotto e se ne **appropriano**, cioè lo usano a modo loro, a volte in modi che il progettista non aveva previsto.
+> 6. **Possibilities** (*possibilità*): il prodotto rende possibili cose che prima non lo erano.
+> 7. Le nuove possibilità **cambiano le attività** stesse: si torna al punto 1, con task diversi da quelli di partenza.
+
 In sintesi: **task → requisiti → idee di design → artefatti → adozione e uso → nuove possibilità → nuovi task**, all'infinito.
+
+> [!important] I concetti chiave
+> - Un artefatto **non si limita a soddisfare** un bisogno: **cambia il modo di lavorare e di vivere** delle persone, e quindi crea bisogni nuovi.
+> - Per questo i requisiti **non sono fissi**: il design non "finisce" mai, perché ogni prodotto sposta il problema. È uno dei motivi per cui il processo di design è **iterativo**.
+> - Il progettista deve osservare non solo come le persone lavorano **oggi**, ma anche come cambieranno **dopo** aver adottato il prodotto.
+
+> [!example] Un altro esempio – Il navigatore GPS
+> 1. **Task**: raggiungere un posto che non si conosce, usando mappe di carta e chiedendo indicazioni.
+> 2. **Bisogno** che emerge: sapere in ogni momento dove svoltare, senza fermarsi a consultare la mappa.
+> 3. **Artefatto**: il navigatore satellitare.
+> 4. **Adozione e uso**: le persone smettono di studiare il percorso prima di partire e si affidano alla voce che dà le indicazioni.
+> 5. **Nuove possibilità e nuovi bisogni**: ci si sposta con più sicurezza anche in città sconosciute, ma ora si vuole sapere **dov'è il traffico in tempo reale**, avere le **mappe offline** quando manca la rete, trovare il **parcheggio** più vicino…
+> 6. Questi bisogni portano a **nuovi artefatti** (navigazione con traffico in tempo reale, app di parcheggio) e il ciclo ricomincia.
 
 ### Esempio: la mobilità
 

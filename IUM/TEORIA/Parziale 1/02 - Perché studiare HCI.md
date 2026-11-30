@@ -26,6 +26,17 @@ I prodotti facili da usare sono **buoni dal punto di vista commerciale**. Aument
 - aumentare la **"lealtà"** dei clienti;
 - **attirarne di nuovi**.
 
+> [!tip] Approfondimento – I cinque vantaggi spiegati
+> - **Produttività**: se un'interfaccia richiede meno passaggi e fa sbagliare meno, l'utente completa lo stesso lavoro in meno tempo. *Es.*: in un gestionale usato da un impiegato 200 volte al giorno, risparmiare 5 secondi a operazione vuol dire quasi 17 minuti al giorno, cioè ore ogni mese per ogni dipendente.
+> - **Riduzione dei costi**:
+>   - *supporto*: meno utenti confusi vuol dire meno chiamate al call center, meno email all'assistenza e meno manuali da scrivere;
+>   - *efficienza*: meno formazione per i nuovi dipendenti e meno errori da correggere (un ordine sbagliato va annullato, rimborsato, rispedito…). Costa anche meno correggere un problema di usabilità in fase di progettazione (con un prototipo) che dopo il rilascio.
+> - **Vendite e profitti**: in un negozio online ogni ostacolo fa perdere clienti. Se l'utente non trova il prodotto, non capisce i costi di spedizione o si blocca nel pagamento, abbandona il carrello e quella vendita è persa. È il ragionamento del "tubo che perde" (vedi sotto).
+> - **Lealtà dei clienti** (*fidelizzazione*): chi si trova bene con un prodotto tende a **tornare** e a non passare alla concorrenza, anche se questa costa un po' meno. Inoltre ha già imparato a usarlo, quindi cambiare gli costerebbe fatica.
+> - **Attirare nuovi clienti**: gli utenti soddisfatti consigliano il prodotto (passaparola, recensioni positive negli store); un prodotto facile da provare convince anche chi è all'inizio scettico o poco esperto.
+>
+> In sintesi: l'usabilità non è un "abbellimento", ma ha un **ritorno economico** misurabile, sia per chi **vende** il prodotto (più vendite, più clienti) sia per chi lo **usa** (più produttività, meno costi).
+
 Diversi casi di studio lo dimostrano. L'usabilità è in genere considerata **segno di qualità** e fornisce un **vantaggio competitivo**.
 
 ## Perché focalizzarsi su utente e interazione?
