@@ -145,6 +145,40 @@ Ogni voce di menu ha un'**etichetta breve** + una **descrizione** che chiarisce 
 > [!tip] Approfondimento – Altri sistemi di navigazione
 > Oltre a questi sistemi "incorporati" nelle pagine, esistono sistemi **supplementari**: **mappa del sito**, **indice A–Z**, **guide/tour** e la **ricerca** interna. Utili soprattutto nei siti grandi o quando la navigazione principale fallisce. Elementi come le **breadcrumb** ("Home > Corsi > IUM") aiutano a rispondere a "dove sono?".
 
+## Come rispondere alle domande aperte
+
+> [!tip] Schema generale (vale per tutte)
+> 1. **Definisci** il concetto in una frase.
+> 2. **Elenca** gli elementi (i 4 comportamenti, i 3 ingredienti, i 3 sistemi di navigazione…).
+> 3. Per ognuno: **cosa fa l'utente** + **un esempio**.
+> 4. Chiudi con le **implicazioni di design**: cosa deve offrire l'interfaccia.
+
+### "Descrivi i comportamenti nella ricerca"
+
+| Comportamento | Cosa vuole l'utente | Esempio | Cosa deve offrire l'interfaccia |
+| --- | --- | --- | --- |
+| **Contenuto noto** | Una risposta precisa; sa cosa cerca e come si chiama | Risultato di una partita | Barra di ricerca, etichette chiare, accesso diretto |
+| **Esplorativa** | Imparare cercando; non c'è una risposta giusta né un punto di arrivo | Un buon ristorante in zona | Categorie, filtri, contenuti e link correlati |
+| **Esaustiva** | Tutto su un argomento, senza perdere nulla; è paziente | Tutto su una malattia | Ricerca che trovi anche termini diversi/sinonimi, risultati completi e ordinati |
+| **Ritrovare** | Rivedere più tardi qualcosa già trovato | Una notizia da leggere stasera | Segnalibri, preferiti, liste "da leggere" |
+
+> [!example]- Esempio di risposta (traccia)
+> *L'architettura dell'informazione si occupa di strutturare l'informazione e aiutare l'utente a trovarla. Gli utenti cercano informazioni in quattro modi diversi.* Nella **ricerca di un contenuto noto** l'utente sa cosa cerca e come si chiama, ad esempio il risultato di una partita: l'interfaccia deve permettergli di arrivarci subito, con una ricerca efficace ed etichette chiare. Nella **ricerca esplorativa** non sa esattamente cosa cerca e impara dal processo stesso, ad esempio cercando un ristorante: servono categorie e filtri per restringere i risultati. Nella **ricerca esaustiva** vuole sapere tutto su un argomento e ripete la ricerca con parole diverse: servono risultati completi. Infine, per **ritrovare informazioni** già viste servono segnalibri e liste "da leggere". *Uno stesso sito deve spesso supportare più comportamenti contemporaneamente.*
+
+### "Progetta l'architettura dell'informazione per il sito/app X"
+Esempio tipico: sito del dipartimento, e-commerce, app di notizie. Rispondi seguendo i **tre ingredienti**:
+1. **Strutturare**: quali **categorie** e quale **organizzazione** (alfabetica, cronologica, geografica, per argomento, per compito). *Es.*: notizie del dipartimento → cronologica; elenco docenti → alfabetica; sezione "Studenti / Futuri studenti / Docenti" → per tipo di utente/compito.
+2. **Etichette**: nel **linguaggio dell'utente**, convenzionali dove possibile (*Home, Contatti, FAQ*), spiegando i termini nuovi; cita gli **errori da evitare** (gergo, lingue mescolate, etichette che non si distinguono).
+3. **Navigazione**: **globale** (*dove sono?*, barra sempre presente), **locale** (*cosa c'è vicino?*, menu della sezione), **contestuale** (*cosa è collegato?*, link nel testo).
+
+Aggiungi quali **comportamenti di ricerca** sono più probabili per quegli utenti e come li supporti (vedi tabella sopra), e ricorda che chi **gestisce** i contenuti deve poterli aggiornare facilmente.
+
+### Altre domande possibili (risposta in breve)
+- **"Cos'è l'architettura dell'informazione?"** → design strutturale di ambienti di informazione condivisi; in pratica come **strutturare** l'informazione e **aiutare a trovarla**. Tre ingredienti: strutturare, etichettare, navigare.
+- **"Quali caratteristiche deve avere una buona etichetta?"** → far scattare l'associazione corretta, linguaggio dell'utente, concetti nuovi spiegati; + i 5 errori frequenti; + esempio easyJet (etichetta + breve descrizione).
+- **"Differenza tra navigazione globale, locale e contestuale"** → le tre domande *dove sono? / cosa c'è vicino? / cosa è collegato?* con un esempio ciascuna.
+- **"Perché è importante trovare l'informazione?"** → se l'utente non la trova è come se non esistesse; ma va bilanciato con chi gestisce i contenuti (creare, aggiornare, processi, politiche).
+
 ## Letture
 - Peter Morville, Louis Rosenfeld – *Information Architecture*, 4ª ed. (abbastanza lungo…)
   - Cap. 2 *Defining Information Architecture*

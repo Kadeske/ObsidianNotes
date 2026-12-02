@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "023c1c8440927106",
+        "id": "00af00195bfac7b1",
         "type": "tabs",
         "children": [
           {
-            "id": "f55445742053bd01",
+            "id": "f8a7af4b67af8791",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IUM/TEORIA/Parziale 1/08 - Architettura dell'Informazione.md",
+                "file": "LIP/Lean/Lean - Guida rapida.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "08 - Architettura dell'Informazione"
+              "title": "Lean - Guida rapida"
             }
           }
         ]
@@ -210,9 +210,17 @@
                     {
                       "tabId": "tab-1795616907074-024l4v3",
                       "conversationId": "conv-1795617572944-3mgbrf5ni"
+                    },
+                    {
+                      "tabId": "tab-1796142422206-cximdiy",
+                      "conversationId": "conv-1796143366105-2od6b4ug1"
+                    },
+                    {
+                      "tabId": "tab-1796205967912-kh4jfup",
+                      "conversationId": "conv-1796206098305-ey8xl8n6z"
                     }
                   ],
-                  "activeTabId": "tab-1795083181042-4agbtec"
+                  "activeTabId": "tab-1796205967912-kh4jfup"
                 }
               },
               "icon": "bot",
@@ -224,7 +232,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 369.5211181640625
+    "width": 489.1214599609375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -240,44 +248,44 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "f55445742053bd01",
+  "active": "0e7671da20d5d016",
   "lastOpenFiles": [
+    "LIP/Benjamin_C._Pierce_-_Types_and_Programming_Languages-The_MIT_Press_2002.pdf",
+    "LIP/Lean/definizione e teoremi usati.md",
+    "LIP/Lean/Lean - Guida rapida.md",
+    "IS_L/01 - Calcolo ND (Deduzione Naturale).md",
+    "LIP/Lean/Lean - Guida rapida.md.tmp.93543.ea766f375a21",
+    "LIP/Lean/Lean - Guida rapida.md.tmp.93543.aa213a8c10dd",
+    "LIP/Lean/Lean - Guida rapida.md.tmp.93543.2dda672134c6",
+    "IS_L/01 - Calcolo ND (Deduzione Naturale).md.tmp.14977.540d5bf7d917",
+    "IS_L/00 - Indice.md",
+    "IS_L/01 - Calcolo ND (Deduzione Naturale).md.tmp.14977.1c3b4fbdeaea",
+    "Istituzioni di Logica/00 - Indice.md",
+    "IS_L/pdf/percorsi_di_logica.pdf",
+    "IS_L/pdf/Programma_2526_dettagliato.pdf",
+    "IS_L/pdf/Possibili_domande_esame_20242025.pdf",
+    "IS_L/pdf/Esercizi_aggiuntivi.pdf",
+    "IS_L/pdf/Dispensa_completezza_2.0.pdf",
+    "Istituzioni di Logica/02 - Semantica e conseguenza logica.md",
+    "Istituzioni di Logica/01 - Il calcolo HK (sintassi).md",
+    "Istituzioni di Logica/Lezioni (claude)/Lezione 1-Induzione, linguaggio proposizionale, semantica.md",
+    "IUM/TEORIA/Parziale 1/09 - La componente umana - Percezione visiva.md",
     "IUM/TEORIA/Parziale 1/13 - Pensiero, ragionamento e metafore.md",
     "IUM/TEORIA/Parziale 1/12 - Memoria.md",
+    "IUM/TEORIA/Parziale 1/08 - Architettura dell'Informazione.md",
     "IUM/TEORIA/Parziale 1/07 - Creazione di prototipi.md",
     "IUM/TEORIA/Parziale 1/06 - Scenari.md",
-    "IUM/TEORIA/Parziale 1/08 - Architettura dell'Informazione.md",
     "IUM/TEORIA/Parziale 1/05 - Requisiti e Personas.md",
     "IUM/TEORIA/Parziale 1/04 - Interaction Design.md",
-    "IUM/TEORIA/Parziale 1/04 - Interaction Design.md.tmp.463021.2eecb462c42a",
     "IUM/TEORIA/Parziale 1/03 - Definizioni e Terminologia.md",
     "IUM/TEORIA/Parziale 1/02 - Perché studiare HCI.md",
-    "IUM/TEORIA/Parziale 1/02 - Perché studiare HCI.md.tmp.463021.ec4ab7f71a30",
     "IUM/TEORIA/Parziale 1/00 - Indice Parziale 1.md",
-    "IUM/TEORIA/Domande/IUM_primo_parziale_VECCHIO_PROGRAMMA.json",
-    "IUM/TEORIA/Domande/IUM_primo_parziale_fuori_corso.json",
-    "IUM/TEORIA/Domande/IUM_primo_parziale_valide.json",
-    "IUM/TEORIA/Domande",
     "DB/LAB/Selezione.md",
-    "DB/LAB/Selezione.md.tmp.382737.4f3e443e3fb6",
     "DB/LAB/00 - Indice.md",
     "DB/LAB/Creazione tabelle.md",
     "DB/LAB/Domini e schemi.md",
     "IUM/TEORIA/Parziale 1/Riassunto complessivo.md",
     "DB/LAB/Funzioni aggregate.md",
-    "DB/LAB/Raggruppamento (GROUP BY e HAVING).md",
-    "DB/LAB/Operazioni di combinazione.md",
-    "DB/LAB/Pattern di query.md",
-    "DB/LAB/Funzioni aggregate.md.tmp.42248.1a16d09388c1",
-    "DB/LAB/Eliminazione di oggetti (DROP).md",
-    "DB/LAB/Query nidificate.md",
-    "DB/LAB/Vincoli di integrità referenziale.md",
-    "DB/LAB/Alter tabelle.md.tmp.20693.2ddfe9ceaabc",
-    "DB/LAB/Operazioni di combinazione.md.tmp.20693.f92c35dd1a70",
-    "DB/LAB/Viste.md",
-    "DB/LAB/Operatori insiemistici.md",
-    "DB/LAB/NULL e logica a tre valori.md",
-    "IUM/TEORIA/Parziale 1/10 - Il processo di lettura.md",
     "IUM/TEORIA/Parziale 1/img/ium_p13_s22.jpg",
     "IUM/TEORIA/Parziale 1/img/ium_p12_s12.jpg",
     "IUM/TEORIA/Parziale 1/img/ium_p12_s03.jpg",
