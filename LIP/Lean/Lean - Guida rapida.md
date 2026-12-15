@@ -30,16 +30,16 @@ set_option autoImplicit false   -- nomi non dichiarati = errore (a inizio file)
 
 **Unicode** (`\` + abbreviazione + spazio):
 
-| scrivi | ottieni | scrivi | ottieni |
-|---|---|---|---|
-| `\to` | `→` | `\and` / `\or` | `∧` / `∨` |
-| `\not` | `¬` | `\iff` | `↔` |
-| `\forall` / `\exists` | `∀` / `∃` | `\<` `\>` | `⟨ ⟩` |
-| `\times` | `×` | `\oplus` | `⊕` |
-| `\comp` | `∘` | `\ne` | `≠` |
-| `\in` | `∈` | `\lambda` | `λ` |
-| `\alpha` | `α` | `x\_1` | `x₁` |
-| `\equiv` | `≡` | `\.` | `·` |
+| scrivi                | ottieni   | scrivi         | ottieni   |
+| --------------------- | --------- | -------------- | --------- |
+| `\to`                 | `→`       | `\and` / `\or` | `∧` / `∨` |
+| `\not`                | `¬`       | `\iff`         | `↔`       |
+| `\forall` / `\exists` | `∀` / `∃` | `\<` `\>`      | `⟨ ⟩`     |
+| `\times`              | `×`       | `\oplus`       | `⊕`       |
+| `\comp`               | `∘`       | `\ne`          | `≠`       |
+| `\in`                 | `∈`       | `\lambda`      | `λ`       |
+| `\alpha`              | `α`       | `x\_1`         | `x₁`      |
+| `\equiv`              | `≡`       | `\.`           | `·`       |
 
 ---
 

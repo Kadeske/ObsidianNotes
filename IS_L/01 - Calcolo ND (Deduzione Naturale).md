@@ -61,7 +61,22 @@ Linguaggio: $\{\neg,\to,\land,\lor\}$.
   - $\alpha\to\beta\land\gamma$ vale $\alpha\to(\beta\land\gamma)$.
 - Combinando le due regole: $\neg A\land A\to B$ vale $((\neg A)\land A)\to B$ (Es. 11.193.1), e $A,\neg A\lor B\vdash B\land A$ ha come premessa $(\neg A)\lor B$ (Es. 11.193.2).
 
-Le lettere $A,B,C$ sono **schemi**: ogni regola rappresenta infinite istanze con la stessa forma.
+Le lettere $A,B,C$ nelle regole sono **schemi** (segnaposto): ogni regola rappresenta infinite istanze con la stessa forma. Al posto di $A$ e $B$ può andare **qualsiasi formula**, anche composta, e **non hanno niente a che fare** con le lettere $A,B,C$ degli esercizi.
+
+> [!important] Cosa significano (a) e (b)
+> Nelle regole $\land$E e $\lor$I la lettera indica la **posizione** nella formula con $\land$ o $\lor$:
+> - **(a)** = il pezzo di **sinistra**;
+> - **(b)** = il pezzo di **destra**.
+>
+> Il nome della formula non conta, conta solo dove sta.
+>
+> | Passaggio | Regola | Perché |
+> |---|---|---|
+> | da $A\land C$ a $A$ | $\land$E(a) | $A$ è a sinistra di $\land$ |
+> | da $A\land C$ a $C$ | $\land$E(b) | $C$ è a destra di $\land$ |
+> | da $B$ a $B\lor C$ | $\lor$I(a) | $B$ diventa il disgiunto di sinistra |
+> | da $C$ a $B\lor C$ | $\lor$I(b) | $C$ diventa il disgiunto di destra |
+> | da $B$ a $C\lor B$ | $\lor$I(**b**) | qui $B$ è a **destra**, anche se si chiama "B" |
 
 ### Congiunzione
 
@@ -87,7 +102,7 @@ $$
 $$
 
 - **$\land$I**: se ho una prova di $A$ e una di $B$, ho una prova di $A\land B$.
-- **$\land$E**: ciò che prova $A\land B$ prova *a fortiori* $A$, e anche $B$.
+- **$\land$E**: ciò che prova $A\land B$ prova *a fortiori* $A$, e anche $B$. **(a)** estrae il congiunto di **sinistra**, **(b)** quello di **destra**.
 
 ### Implicazione
 
@@ -145,7 +160,7 @@ $$
 \end{prooftree}
 $$
 
-- **$\lor$I**: ciò che prova $A$ (o $B$) prova *a fortiori* $A\lor B$.
+- **$\lor$I**: ciò che prova $A$ (o $B$) prova *a fortiori* $A\lor B$. **(a)** se la premessa diventa il disgiunto di **sinistra**, **(b)** se diventa quello di **destra**. L'altro disgiunto è una formula qualsiasi, scelta da te.
 - **$\lor$E** (*ragionamento per casi*): se assumendo $A$ deduco $C$, **e** assumendo $B$ deduco $C$, allora ciò che prova $A\lor B$ prova anche $C$. Si chiudono le assunzioni $[A]^i$ e $[B]^j$, e $C$ dipende solo dalle assunzioni su cui si fonda $A\lor B$.
 
 ### Negazione (regole classiche)
@@ -184,9 +199,9 @@ $$
 
 | Connettivo | Introduzione | Eliminazione | Chiude assunzioni? |
 |---|---|---|---|
-| $\land$ | da $A$ e $B$ → $A\land B$ | da $A\land B$ → $A$ (oppure $B$) | no |
+| $\land$ | da $A$ e $B$ → $A\land B$ | da $A\land B$ → $A$ (a, sinistra) oppure $B$ (b, destra) | no |
 | $\to$ | da $[A]\vdots B$ → $A\to B$ | da $A$ e $A\to B$ → $B$ | sì, $\to$I |
-| $\lor$ | da $A$ (o $B$) → $A\lor B$ | da $A\lor B$, $[A]\vdots C$, $[B]\vdots C$ → $C$ | sì, $\lor$E |
+| $\lor$ | da $A$ (a, sinistra) o da $B$ (b, destra) → $A\lor B$ | da $A\lor B$, $[A]\vdots C$, $[B]\vdots C$ → $C$ | sì, $\lor$E |
 | $\neg$ | (RAA) da $[\neg A]\vdots B,\neg B$ → $A$ | (EFQ) da $A,\neg A$ → $B$ | sì, RAA |
 
 ---
@@ -597,11 +612,14 @@ Per la domanda *"Dimostri l'equivalenza tra ND e PK"* (Dispensa Calcoli, Teor. 5
 1. Se $Y\vdash_{ND}\varphi$, allora $\vdash_{PK}\Gamma_Y\Rightarrow\varphi$ per ogni successione $\Gamma_Y$ degli elementi di $Y$.
 2. Se $\vdash_{PK}\Gamma\Rightarrow\varphi$, allora $|\Gamma|\vdash_{ND}\varphi$, dove $|\Gamma|$ è l'insieme degli elementi di $\Gamma$.
 
-Entrambe si provano per **induzione sul numero di vertici** dell'albero (base $n=1$, non $0$). Si traduce ogni regola di un calcolo nell'altro: in dispensa sono trattati i casi $\land$I, $\land$E(a), $\to$I (ND→PK) e $\land$s, $\to$d (PK→ND). Corrispondenze chiave: **$\to$I ↔ $\to$d**, **$\land$I ↔ $\land$d**, **$\land$E ↔ $\land$s + cut**. Si approfondisce dopo aver studiato PK.
+Entrambe si provano per **induzione sul numero di vertici** dell'albero (base $n=1$, non $0$). Si traduce ogni regola di un calcolo nell'altro: in dispensa sono trattati i casi $\land$I, $\land$E(a), $\to$I (ND→PK) e $\land$s, $\to$d (PK→ND). Corrispondenze chiave: **$\to$I ↔ $\to$d**, **$\land$I ↔ $\land$d**, **$\land$E ↔ $\land$s + cut**. Dimostrazione completa in [[05 - Calcolo PK (Sequenti)#7. Equivalenza tra ND e PK (dispensa Calcoli, Teor. 5)|PK, §7]].
 
 ---
 
 ## 10. Esercizi
+
+> [!tip] Esercizi svolti in sessione
+> Tutti gli esercizi aggiuntivi sono risolti, con gli errori tipici, in [[02 - Esercizi ND]].
 
 ### Da fare (Esercizi aggiuntivi, tutti $\vdash_{ND}$)
 
