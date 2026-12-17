@@ -22,7 +22,7 @@ In fondo ci sono anche i [[#Quiz di algebra relazionale|due quiz di algebra]] de
 
 ## Schema 1 — Provini cinematografici
 
-> Appello del **21/01/2021** · file [[DB/TEORIA/vecchi_esami/BD1-Esercizi-21gen2021-1.pdf|BD1-Esercizi-21gen2021-1.pdf]]
+> Appello del **21/01/2021** · file [[BD1-Esercizi-21gen2021-1.pdf|BD1-Esercizi-21gen2021-1.pdf]]
 
 - REGISTA(<u>CFregista</u>, Nome, Cognome, CasaDiProduzione)
 - ATTORE(<u>CFattore</u>, Nome, Cognome, Età)
@@ -74,7 +74,7 @@ Elencare il CF di tutti gli attori che hanno fatto un provino per un regista del
 
 ## Schema 2 — Case costruttrici, automobili e proprietari
 
-> Prima prova parziale dell'**08/11/2022**, Compito C (file [[DB/TEORIA/vecchi_esami/primo_parziale_8_11_2022 (1).pdf|primo_parziale_8_11_2022 (1).pdf]]) e Compito D (file [[DB/TEORIA/vecchi_esami/Parziale_1_BD_-_08.11.2022 (2).pdf|Parziale_1_BD_-_08.11.2022 (2).pdf]]). I due compiti usano lo stesso schema con domande diverse.
+> Prima prova parziale dell'**08/11/2022**, Compito C (file [[primo_parziale_8_11_2022 (1).pdf|primo_parziale_8_11_2022 (1).pdf]]) e Compito D (file [[Parziale_1_BD_-_08.11.2022 (2).pdf|Parziale_1_BD_-_08.11.2022 (2).pdf]]). I due compiti usano lo stesso schema con domande diverse.
 
 Si assuma che nessun campo possa avere valore `NULL`.
 
@@ -187,7 +187,7 @@ Elencare nome e cognome delle persone che non posseggono nessuna automobile. Dis
 
 ## Schema 3 — Libreria
 
-> Esame totale del **22/06/2023** · file [[DB/TEORIA/vecchi_esami/Esame_Totale_BD_22_06_23 (1).pdf|Esame_Totale_BD_22_06_23 (1).pdf]]
+> Esame totale del **22/06/2023** · file [[Esame_Totale_BD_22_06_23 (1).pdf|Esame_Totale_BD_22_06_23 (1).pdf]]
 
 Si assume che ogni libro abbia un unico autore.
 

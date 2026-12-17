@@ -1,6 +1,6 @@
 # 05 - Caratteristiche evolute dei DBMS relazionali
 
-> Fonte: [[DB/TEORIA/PDF/05 - Caratteristiche evolute dei DBMS.pdf]]
+> Fonte: [[05 - Caratteristiche evolute dei DBMS.pdf]]
 > Slide tratte in parte da Atzeni, Ceri, Fraternali, Paraboschi, Torlone — *Basi di dati*, 4ª ed., McGraw-Hill 2014
 
 **Argomenti**

@@ -20,7 +20,7 @@
 
 ## Appello del 21 gennaio 2021
 
-> File: [[DB/TEORIA/vecchi_esami/TemiBD1Teoria.txt|TemiBD1Teoria.txt]] (domande) · [[DB/TEORIA/vecchi_esami/BD1-Esercizi-21gen2021-1.pdf|BD1-Esercizi-21gen2021-1.pdf]] (esercizi)
+> File: [[TemiBD1Teoria.txt|TemiBD1Teoria.txt]] (domande) · [[BD1-Esercizi-21gen2021-1.pdf|BD1-Esercizi-21gen2021-1.pdf]] (esercizi)
 
 ### Domande
 
@@ -181,7 +181,7 @@ Quali di questi insiemi di attributi sono chiavi di R: {A}, {A, E}, {A, E, G}? D
 
 ## Prima prova parziale dell'8 novembre 2022 — Compito C
 
-> File: [[DB/TEORIA/vecchi_esami/primo_parziale_8_11_2022 (1).pdf|primo_parziale_8_11_2022 (1).pdf]] (scansione di un compito svolto; le risposte dello studente non sono riportate). Nella scansione le parti di algebra e livello fisico sono intestate "Compito D", ma le domande sono diverse da quelle del Compito D riportato più sotto.
+> File: [[primo_parziale_8_11_2022 (1).pdf|primo_parziale_8_11_2022 (1).pdf]] (scansione di un compito svolto; le risposte dello studente non sono riportate). Nella scansione le parti di algebra e livello fisico sono intestate "Compito D", ma le domande sono diverse da quelle del Compito D riportato più sotto.
 
 ### Parte 1 — Domande
 
@@ -393,7 +393,7 @@ Quale affermazione su record spanned e unspanned è corretta?
 
 ## Prima prova parziale dell'8 novembre 2022 — Compito D
 
-> File: [[DB/TEORIA/vecchi_esami/Parziale_1_BD_-_08.11.2022 (2).pdf|Parziale_1_BD_-_08.11.2022 (2).pdf]]
+> File: [[Parziale_1_BD_-_08.11.2022 (2).pdf|Parziale_1_BD_-_08.11.2022 (2).pdf]]
 
 ### Parte 1 — Domande
 
@@ -611,7 +611,7 @@ Quale affermazione sui formati dei record fisso e auto-descrittivo è corretta?
 
 ## Esame totale del 22 giugno 2023
 
-> File: [[DB/TEORIA/vecchi_esami/Esame_Totale_BD_22_06_23 (1).pdf|Esame_Totale_BD_22_06_23 (1).pdf]] (scansione; alcune parti sono tagliate nell'originale)
+> File: [[Esame_Totale_BD_22_06_23 (1).pdf|Esame_Totale_BD_22_06_23 (1).pdf]] (scansione; alcune parti sono tagliate nell'originale)
 
 ### Domande
 

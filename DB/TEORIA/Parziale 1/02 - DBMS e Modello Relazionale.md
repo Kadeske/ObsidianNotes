@@ -1,6 +1,6 @@
 # 02 - DBMS e Modello Relazionale
 
-> Fonte: [[DB/TEORIA/PDF/02 - DBMS e Modello Relazionale.pdf]] — Libro di testo: capitoli 1 e 2
+> Fonte: [[02 - DBMS e Modello Relazionale.pdf]] — Libro di testo: capitoli 1 e 2
 > Slide tratte in parte da Atzeni, Ceri, Fraternali, Paraboschi, Torlone — *Basi di dati*, McGraw-Hill
 
 **Argomenti**

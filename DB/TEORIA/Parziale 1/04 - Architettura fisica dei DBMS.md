@@ -1,6 +1,6 @@
 # 04 - Architettura fisica dei DBMS
 
-> Fonte: [[DB/TEORIA/PDF/04 - Architettura fisica dei DBMS.pdf]]
+> Fonte: [[04 - Architettura fisica dei DBMS.pdf]]
 > **Materiale**: Atzeni, Ceri, Fraternali, Paraboschi, Torlone — *Basi di dati*, 5ª ed., McGraw-Hill 2018, **cap. 11**
 > oppure Garcia-Molina, Ullman, Widom — *Database Systems: The Complete Book*, 2/E, Pearson 2009, sez. 13.1–13.2, 13.5–13.8, 14.1–14.3, 15.1–15.4.1
 

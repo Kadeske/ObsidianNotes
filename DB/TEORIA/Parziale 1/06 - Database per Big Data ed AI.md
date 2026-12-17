@@ -1,7 +1,7 @@
 # 06 - DBMS nell'era dei Big Data e dell'AI
 
 > **NoSQL, distribuzione e convergenza dei modelli**
-> Fonte: [[DB/TEORIA/PDF/06 - Database per Big Data ed AI.pdf]]
+> Fonte: [[06 - Database per Big Data ed AI.pdf]]
 
 > [!summary] Obiettivi
 > 1. Capire **perché sono nati i database NoSQL** e quali limiti del modello relazionale affrontano.

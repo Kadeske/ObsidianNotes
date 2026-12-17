@@ -2,7 +2,7 @@
 
 > **Basi di Dati** — Prof. Daniele Riboni (riboni@unica.it)
 > Università degli Studi di Cagliari, Dipartimento di Matematica e Informatica
-> Fonte: [[DB/TEORIA/PDF/01 - Introduzione al corso.pdf]]
+> Fonte: [[01 - Introduzione al corso.pdf]]
 
 ---
 

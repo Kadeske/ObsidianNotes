@@ -1,6 +1,6 @@
 # 03 - Algebra relazionale
 
-> Fonte: [[DB/TEORIA/PDF/03 - Algebra relazionale.pdf]]
+> Fonte: [[03 - Algebra relazionale.pdf]]
 > Slide tratte in parte da Atzeni, Ceri, Fraternali, Paraboschi, Torlone — *Basi di dati*, McGraw-Hill
 
 ---

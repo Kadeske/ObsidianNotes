@@ -18,7 +18,7 @@ Appunti ricavati dalle slide del corso (link in [[Link-Slide-Teoria]]), **esclus
 
 | # | Nota | Argomenti principali |
 | --- | --- | --- |
-| 01 | [[01 - Introduzione al corso]] | Organizzazione, modalità d'esame, valutazione |
+| 01 | [[IUM/TEORIA/Parziale 1/01 - Introduzione al corso]] | Organizzazione, modalità d'esame, valutazione |
 | 02 | [[02 - Perché studiare HCI]] | Impatto dell'HCI, valore economico dell'usabilità, HCI come innovazione visibile |
 | 03 | [[03 - Definizioni e Terminologia]] | Definizione di HCI, sistemi interattivi, interfaccia utente, ISO 9241-210, IxD vs UX, usabilità di Nielsen |
 | 04 | [[04 - Interaction Design]] | 4 approcci al design, UCD, bisogni e Maslow, ciclo Task-Artifact, iterazioni, elaborazione e riduzione, fasi del processo |
