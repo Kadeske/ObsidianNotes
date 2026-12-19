@@ -1,8 +1,89 @@
 # Guida agli esercizi di normalizzazione
 
 > Come risolvere gli esercizi su **dipendenze funzionali, chiusure, chiavi e BCNF**.
-> Niente teoria: procedure, modelli di risposta ed errori da evitare. Per gli esercizi da svolgere vedi [[Esercizi_normalizzazione]].
+> Un breve ripasso iniziale, poi solo pratica: procedure, modelli di risposta ed errori da evitare. Per gli esercizi da svolgere vedi [[Esercizi_normalizzazione]].
 > Riferimenti: [[10 - Normalizzazione|lezione 10]] · [[11 - Esercitazione normalizzazione|esercitazione 11]]
+
+---
+
+## Memo — Sigle e simboli
+
+> [!note] Le due sigle da non confondere
+> - **FD** = *Functional Dependency*, **dipendenza funzionale**. È un **legame tra attributi**: X → Y vuol dire che due righe con lo stesso X hanno per forza lo stesso Y. *Matricola → Nome* vale; *Nome → Matricola* no (due studenti possono chiamarsi Anna).
+> - **BCNF** = *Boyce-Codd Normal Form*, **forma normale di Boyce-Codd**. È una **regola sulla tabella**: in ogni FD non banale il lato sinistro deve essere una superchiave.
+>
+> Le **FD** sono i dati dell'esercizio, la **BCNF** è il controllo che ci fai sopra.
+
+| Sigla / simbolo | Si legge | Significato |
+|---|---|---|
+| **FD** | dipendenza funzionale | X → Y: X determina Y |
+| **BCNF** | forma normale di Boyce-Codd | Ogni lato sinistro è superchiave: è l'obiettivo degli esercizi |
+| **3NF** | terza forma normale | Versione più permissiva della BCNF: si usa quando la BCNF farebbe perdere delle FD |
+| **FK** | *Foreign Key*, chiave esterna | Attributo che rimanda alla chiave di un'altra tabella |
+| **ER** | entità-relazione | Lo schema della progettazione, non della normalizzazione |
+| **R(A, B, C)** | relazione R | La tabella R con attributi A, B, C |
+| **F** | insieme F | L'elenco di tutte le FD date dall'esercizio |
+| **X → Y** | X determina Y | X = lato sinistro, Y = lato destro |
+| **AB → C** | A e B **insieme** determinano C | AB sono due attributi, non uno |
+| $X^+$ | chiusura di X | Tutti gli attributi che si ricavano da X |
+| <u>A</u> | A sottolineato | A fa parte della chiave |
+
+> [!warning] Attenzione a CF
+> Negli esercizi con le lettere (R(A, B, C, …)) **CF** sono i due attributi **C** e **F**. Negli esercizi con un testo è **un solo** attributo, il **codice fiscale**. Allo stesso modo **F** può essere un attributo oppure l'insieme delle FD: lo capisci dal contesto ($F = \{…\}$ è l'insieme).
+
+---
+
+## Ripasso — Cos'è la normalizzazione e cosa serve sapere
+
+**Normalizzare** vuol dire prendere una relazione "troppo grande", che mescola più concetti, e **dividerla in relazioni più piccole** in cui ogni informazione è scritta una volta sola, senza perdere dati.
+
+### Il problema, con un esempio
+
+ESAMI(<u>Matricola</u>, <u>Corso</u>, Nome, CFU, Voto)
+
+| Matricola | Corso | Nome | CFU | Voto |
+|---|---|---|---|---|
+| 101 | Basi di dati | Anna | 9 | 28 |
+| 101 | Reti | Anna | 6 | 30 |
+| 102 | Basi di dati | Luca | 9 | 25 |
+
+Il nome di Anna e i CFU di Basi di dati sono ripetuti (**ridondanza**). Ne derivano tre **anomalie**:
+
+| Anomalia | Cosa succede qui |
+|---|---|
+| **Aggiornamento** | Se cambiano i CFU di Basi di dati, vanno modificate più righe; se ne dimentico una, i dati si contraddicono |
+| **Cancellazione** | Se cancello l'esame di Luca, perdo anche il suo nome |
+| **Inserimento** | Non posso registrare un corso nuovo finché nessuno ne sostiene l'esame |
+
+**La causa**: Nome dipende solo da Matricola e CFU solo da Corso, cioè da **una parte** della chiave.
+**La soluzione**: una relazione per ogni concetto.
+
+- STUDENTI(<u>Matricola</u>, Nome)
+- CORSI(<u>Corso</u>, CFU)
+- ESAMI(<u>Matricola</u>, <u>Corso</u>, Voto)
+
+### I concetti da sapere
+
+| Concetto | In parole semplici | Nell'esempio |
+|---|---|---|
+| **Dipendenza funzionale (FD)** X → Y | Due righe con lo stesso X hanno per forza lo stesso Y | Matricola → Nome · Corso → CFU · Matricola, Corso → Voto |
+| **FD banale** | Y è già contenuto in X: vale sempre, si ignora | Matricola, Corso → Corso |
+| **Chiusura** $X^+$ | Tutti gli attributi che si ricavano partendo da X | {Matricola}⁺ = {Matricola, Nome} |
+| **Superchiave** | Un insieme la cui chiusura contiene **tutti** gli attributi | {Matricola, Corso, Nome} |
+| **Chiave** | Una superchiave **minimale**: non si può togliere niente | {Matricola, Corso} |
+| **BCNF** | In ogni FD non banale il lato **sinistro è una superchiave** | ESAMI iniziale: no (Matricola → Nome) · le tre relazioni finali: sì |
+| **Decomposizione senza perdita** | Con il join si riottiene esattamente la relazione di partenza | Matricola e Corso restano in ESAMI e fanno da collegamento |
+| **Conservazione delle dipendenze** | Ogni FD si può ancora controllare dentro una sola relazione | Ognuna delle tre FD sta in una relazione |
+
+### Come si collegano negli esercizi
+
+1. Trovi le **FD** (date, oppure da ricavare dal testo) → [[#5. Tipo D — Trovare le FD da un testo o da una tabella|§5]]
+2. Con la **chiusura** trovi le **chiavi** → [[#1. Calcolare la chiusura $X +$|§1]], [[#3. Tipo B — "$K$ è chiave?"|§3]], [[#4. Tipo C — Trovare tutte le chiavi|§4]]
+3. Controlli se ogni lato sinistro è superchiave (**BCNF**) → [[#6. Tipo E — Verificare la BCNF|§6]]
+4. Se una FD viola la BCNF, **decomponi** → [[#7. Tipo E — Decomporre in BCNF|§7]]
+
+> [!summary] Il minimo indispensabile
+> Saper **calcolare una chiusura**, riconoscere una **chiave**, dire **quale FD viola la BCNF** e **separarla** in una nuova relazione. Per la teoria completa: [[10 - Normalizzazione|lezione 10]].
 
 ---
 
