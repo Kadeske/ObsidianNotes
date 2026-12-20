@@ -57,41 +57,7 @@ Prima di disegnare, si annota ogni frase con il costrutto che introduce.
 
 ### Lo schema
 
-```mermaid
-flowchart LR
-    PAL["Palestra<br/>● Nome<br/>Indirizzo (Via, Civico, Città)<br/>Telefono (1,N)"]
-    SAL["Sala<br/>Numero · Superficie<br/>● ⟨Numero, Palestra⟩"]
-    PER["Personale<br/>● Codice · ● CF<br/>Nome · Cognome"]
-    IST["Istruttore<br/>Certificazione (1,N)"]
-    REC["Receptionist<br/>Turno"]
-    CLI["Cliente<br/>● Tessera · ● CF<br/>Nome · Cognome · DataNascita<br/>Email (0,1)"]
-    ABB["Abbonamento<br/>Tipo · DataInizio · DataScadenza · Prezzo<br/>● ⟨Cliente, Palestra, DataInizio⟩"]
-    COR["Corso<br/>● Codice · Disciplina<br/>Giorno · Orario · NumPrenotazioni"]
-    PRE["Prenotazione<br/>DataLezione<br/>● ⟨Cliente, Corso, DataLezione⟩"]
-    UBI{Ubicazione}
-    LAV{Lavoro}
-    SUP{Supervisione}
-    AC{A-C}
-    AP{A-P}
-    ORG{Organizzazione}
-    SVO{Svolgimento}
-    CON{Conduzione}
-    PC{P-Cl}
-    PCO{P-Co}
-    SAL ---|"(1,1)"| UBI ---|"(1,N)"| PAL
-    PER ---|"(1,1)"| LAV ---|"(1,N)"| PAL
-    IST ---|"Supervisionato (0,1)"| SUP
-    SUP ---|"Supervisore (0,N)"| IST
-    ABB ---|"(1,1)"| AC ---|"(1,N)"| CLI
-    ABB ---|"(1,1)"| AP ---|"(0,N)"| PAL
-    COR ---|"(1,1)"| ORG ---|"(0,N)"| PAL
-    COR ---|"(1,1)"| SVO ---|"(0,N)"| SAL
-    COR ---|"(1,1)"| CON ---|"(0,N)"| IST
-    PRE ---|"(1,1)"| PC ---|"(0,N)"| CLI
-    PRE ---|"(1,1)"| PCO ---|"(0,N)"| COR
-    IST -->|"(t,s)"| PER
-    REC -->|"(t,s)"| PER
-```
+![[ER-palestre-concettuale.svg]]
 
 ### Entità
 
@@ -214,41 +180,7 @@ Personale (t,s) → Istruttore (Certificazione (1,N), Supervisione, Conduzione),
 
 ## Lo schema ristrutturato
 
-```mermaid
-flowchart LR
-    PAL["Palestra<br/>● Nome · Via · Civico · Città"]
-    TEL["Telefono<br/>● Numero"]
-    SAL["Sala<br/>Numero · Superficie<br/>● ⟨Numero, Palestra⟩"]
-    PER["Personale<br/>● Codice · CF · Nome · Cognome<br/>Tipo · Turno (0,1)"]
-    CER["Certificazione<br/>● Nome"]
-    CLI["Cliente<br/>● Tessera · CF · Nome · Cognome<br/>DataNascita · Email (0,1)"]
-    ABB["Abbonamento<br/>Tipo · DataInizio · DataScadenza · Prezzo<br/>● ⟨Cliente, Palestra, DataInizio⟩"]
-    COR["Corso<br/>● Codice · Disciplina · Giorno · Orario"]
-    PRE["Prenotazione<br/>DataLezione<br/>● ⟨Cliente, Corso, DataLezione⟩"]
-    REC{Recapito}
-    UBI{Ubicazione}
-    LAV{Lavoro}
-    POS{Possesso}
-    SUP{Supervisione}
-    AC{A-C}
-    AP{A-P}
-    SVO{Svolgimento}
-    CON{Conduzione}
-    PC{P-Cl}
-    PCO{P-Co}
-    PAL ---|"(1,N)"| REC ---|"(1,1)"| TEL
-    SAL ---|"(1,1)"| UBI ---|"(1,N)"| PAL
-    PER ---|"(1,1)"| LAV ---|"(1,N)"| PAL
-    PER ---|"(0,N)"| POS ---|"(1,N)"| CER
-    PER ---|"Supervisionato (0,1)"| SUP
-    SUP ---|"Supervisore (0,N)"| PER
-    ABB ---|"(1,1)"| AC ---|"(1,N)"| CLI
-    ABB ---|"(1,1)"| AP ---|"(0,N)"| PAL
-    COR ---|"(1,1)"| SVO ---|"(0,N)"| SAL
-    COR ---|"(1,1)"| CON ---|"(0,N)"| PER
-    PRE ---|"(1,1)"| PC ---|"(0,N)"| CLI
-    PRE ---|"(1,1)"| PCO ---|"(0,N)"| COR
-```
+![[ER-palestre-ristrutturato.svg]]
 
 > [!example] Cosa scrivere nel compito per la richiesta 2 (solo le modifiche)
 > 1. **Ridondanze**: elimino l'attributo NumPrenotazioni (conteggio di Prenotazione, aggiornato a ogni prenotazione, letto raramente) e l'associazione Organizzazione (derivabile dal ciclo Corso–Sala–Palestra); cade il vincolo RV2.

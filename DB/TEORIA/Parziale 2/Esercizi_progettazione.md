@@ -10,6 +10,7 @@
 - Lezione 07: [[07 - Progettazione Concettuale e Modello Entità-Relazione#^ex-hotel|catena di hotel]], [[07 - Progettazione Concettuale e Modello Entità-Relazione#^es-noleggio|noleggio film]], [[07 - Progettazione Concettuale e Modello Entità-Relazione#^es-azienda-card|azienda]]
 - Lezione 08: [[08 - Generalizzazioni in E-R#^es-veicoli|veicoli]], [[08 - Generalizzazioni in E-R#^es-centro|centro culturale]]
 - Lezione 09: [[09 - Progettazione Logica#^es-aste-er|vendite all'asta]] (completo fino al relazionale)
+- Lezione 12: [[12 - Esercitazione di progettazione#^es-comuni|finanziamenti ai comuni]], [[12 - Esercitazione di progettazione#^es-ordini|ordini e giacenze]], [[12 - Esercitazione di progettazione#^es-film|noleggio film]] (completi fino al relazionale)
 
 ---
 
@@ -178,26 +179,7 @@ Per ogni esercizio:
 > Una clinica veterinaria vuole gestire visite e prescrizioni. Dei proprietari si conosce CF, nome, cognome, indirizzo (via, città, CAP) ed eventualmente il telefono. Ogni animale appartiene a un solo proprietario ed è identificato dal suo nome insieme al proprietario (lo stesso proprietario non dà lo stesso nome a due animali); se ne conosce la specie e la data di nascita. Dei cani si conosce anche la razza e il numero di microchip (univoco); dei gatti si sa se vivono in appartamento. Ci sono anche animali di altre specie (conigli, criceti…) di cui non interessano altre informazioni. Dei veterinari si conosce la matricola, nome, cognome e le specializzazioni (una o più). Ogni visita riguarda un animale ed è effettuata da un veterinario in una certa data e ora; se ne registrano la diagnosi e il costo. Un animale può essere visitato più volte, anche dallo stesso veterinario. In una visita possono essere prescritti più farmaci, ognuno con un dosaggio; dei farmaci si conosce il codice, il nome commerciale e il principio attivo.
 
 > [!success]- 1. Schema ER
-> ```mermaid
-> flowchart LR
->     PRO["Proprietario<br/>● CF · Nome · Cognome<br/>Indirizzo (Via, Città, CAP) · Telefono (0,1)"]
->     ANI["Animale<br/>Nome · Specie · DataNascita<br/>● ⟨Nome, Proprietario⟩"]
->     CAN["Cane<br/>Razza · Microchip"]
->     GAT["Gatto<br/>Appartamento"]
->     VET["Veterinario<br/>● Matricola · Nome · Cognome<br/>Specializzazione (1,N)"]
->     VIS["Visita<br/>Data · Ora · Diagnosi · Costo<br/>● ⟨Veterinario, Data, Ora⟩"]
->     FAR["Farmaco<br/>● Codice · NomeCommerciale<br/>PrincipioAttivo"]
->     POS{Possesso}
->     VA{V-A}
->     VV{V-V}
->     PRE{"Prescrizione<br/>(Dosaggio)"}
->     PRO ---|"(1,N)"| POS ---|"(1,1)"| ANI
->     VIS ---|"(1,1)"| VA ---|"(0,N)"| ANI
->     VIS ---|"(1,1)"| VV ---|"(0,N)"| VET
->     VIS ---|"(0,N)"| PRE ---|"(0,N)"| FAR
->     CAN -->|"(p,e)"| ANI
->     GAT -->|"(p,e)"| ANI
-> ```
+> ![[ER-veterinaria.svg]]
 >
 > **Scelte**
 > - `Visita` è **reificata**: lo stesso animale può essere visitato più volte dallo stesso veterinario.
@@ -245,33 +227,7 @@ Per ogni esercizio:
 > Una rete di biblioteche comunali vuole gestire il proprio patrimonio. Ogni biblioteca ha un nome univoco, un indirizzo e un orario di apertura. Dei libri si conosce ISBN, titolo, anno di pubblicazione, editore e gli autori (uno o più), di cui si conoscono codice, nome e cognome. Ogni biblioteca possiede una o più copie dei libri; ogni copia è identificata da un numero di inventario progressivo all'interno della biblioteca e se ne conosce lo stato di conservazione. Gli utenti hanno un numero di tessera valido in tutte le biblioteche; se ne conoscono nome, cognome ed email. Gli utenti sono studenti (se ne conosce la scuola) o adulti; alcuni adulti sono volontari, e per loro si registra la biblioteca in cui prestano servizio. Ogni prestito riguarda una copia e un utente; si registrano la data di inizio, la data di scadenza e, quando avviene, la data di restituzione. Lo stesso utente può prendere in prestito più volte la stessa copia.
 
 > [!success]- 1. Schema ER
-> ```mermaid
-> flowchart LR
->     BIB["Biblioteca<br/>● Nome · Indirizzo · Orario"]
->     LIB["Libro<br/>● ISBN · Titolo · Anno · Editore"]
->     AUT["Autore<br/>● Codice · Nome · Cognome"]
->     COP["Copia<br/>NumInventario · Stato<br/>● ⟨NumInventario, Biblioteca⟩"]
->     UTE["Utente<br/>● Tessera · Nome · Cognome · Email"]
->     STU["Studente<br/>Scuola"]
->     ADU["Adulto"]
->     VOL["Volontario"]
->     PRE["Prestito<br/>DataInizio · DataScadenza<br/>DataRestituzione (0,1)<br/>● ⟨Copia, DataInizio⟩"]
->     SCR{Scrittura}
->     ESE{Esemplare}
->     POS{Possesso}
->     PC{P-C}
->     PU{P-U}
->     SER{Servizio}
->     LIB ---|"(1,N)"| SCR ---|"(1,N)"| AUT
->     COP ---|"(1,1)"| ESE ---|"(1,N)"| LIB
->     COP ---|"(1,1)"| POS ---|"(1,N)"| BIB
->     PRE ---|"(1,1)"| PC ---|"(0,N)"| COP
->     PRE ---|"(1,1)"| PU ---|"(0,N)"| UTE
->     VOL ---|"(1,1)"| SER ---|"(0,N)"| BIB
->     STU -->|"(t,e)"| UTE
->     ADU -->|"(t,e)"| UTE
->     VOL -->|"sottoinsieme"| ADU
-> ```
+> ![[ER-biblioteche.svg]]
 >
 > **Scelte**
 > - `Copia` identificata esternamente dalla biblioteca (numero progressivo **all'interno** della biblioteca).
@@ -321,33 +277,7 @@ Per ogni esercizio:
 > Un'associazione sportiva organizza tornei di calcetto. Ogni torneo è identificato da nome ed edizione (anno) e ha una quota di iscrizione. Le squadre hanno un nome univoco e un colore di maglia; ogni squadra si iscrive a uno o più tornei. Per ogni torneo a cui è iscritta, ogni squadra presenta una rosa di giocatori, ognuno con un numero di maglia; un giocatore può giocare in squadre diverse in tornei diversi, ma in un torneo gioca per una sola squadra. Dei giocatori si conoscono CF, nome, cognome e data di nascita. Le partite di un torneo sono numerate progressivamente; di ogni partita si conoscono la data, il campo, la squadra di casa, quella ospite e il risultato. Di ogni gol si conoscono la partita, il minuto e il giocatore che l'ha segnato. Ogni partita è diretta da un arbitro, di cui si conoscono codice, nome e cognome.
 
 > [!success]- 1. Schema ER
-> ```mermaid
-> flowchart LR
->     TOR["Torneo<br/>● ⟨Nome, Edizione⟩ · Quota"]
->     SQU["Squadra<br/>● Nome · ColoreMaglia"]
->     GIO["Giocatore<br/>● CF · Nome · Cognome · DataNascita"]
->     PAR["Partita<br/>Numero · Data · Campo<br/>GolCasa (0,1) · GolOspite (0,1)<br/>● ⟨Numero, Torneo⟩"]
->     GOL["Gol<br/>Minuto<br/>● ⟨Partita, Minuto, Giocatore⟩"]
->     ARB["Arbitro<br/>● Codice · Nome · Cognome"]
->     ISC{Iscrizione}
->     ROS{"Rosa<br/>(NumeroMaglia)"}
->     CAL{Calendario}
->     CAS{Casa}
->     OSP{Ospite}
->     DIR{Direzione}
->     MAR{Marcatura}
->     NEL{G-P}
->     SQU ---|"(1,N)"| ISC ---|"(0,N)"| TOR
->     GIO ---|"(1,N)"| ROS
->     ROS ---|"(1,N)"| SQU
->     ROS ---|"(0,N)"| TOR
->     PAR ---|"(1,1)"| CAL ---|"(0,N)"| TOR
->     PAR ---|"(1,1)"| CAS ---|"(0,N)"| SQU
->     PAR ---|"(1,1)"| OSP ---|"(0,N)"| SQU
->     PAR ---|"(1,1)"| DIR ---|"(0,N)"| ARB
->     GOL ---|"(1,1)"| NEL ---|"(0,N)"| PAR
->     GOL ---|"(1,1)"| MAR ---|"(0,N)"| GIO
-> ```
+> ![[ER-calcetto.svg]]
 >
 > **Scelte**
 > - `Rosa` è **ternaria** (Giocatore, Squadra, Torneo): il numero di maglia dipende da tutti e tre.

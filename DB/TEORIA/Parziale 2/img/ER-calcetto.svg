@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1654" height="600" viewBox="18 28 1654 600" font-family="Helvetica, Arial, sans-serif">
+<style>polyline{fill:none;stroke:#111;stroke-width:1.4}rect,polygon,circle,ellipse{fill:#fff;stroke:#111;stroke-width:1.4}.k{fill:#111}text{fill:#111}</style>
+<rect x="18" y="28" width="1654" height="600" style="fill:#F5F6FA;stroke:none"/>
+<polyline points="180,98 180,64"/>
+<polyline points="230,98 230,64"/>
+<polyline points="286,98 286,64"/>
+<polyline points="168,86 256,86"/>
+<polyline points="165,469.5 121,469.5"/>
+<polyline points="165,490.5 121,490.5"/>
+<polyline points="470,269 470,235"/>
+<polyline points="625,278 625,244"/>
+<polyline points="662,278 662,244"/>
+<polyline points="714,278 714,244"/>
+<polyline points="777,278 782,244"/>
+<polyline points="1070,278 1070,244"/>
+<polyline points="1013,316 1013,266 1127,266 1127,316"/>
+<polyline points="1320,278 1320,244"/>
+<polyline points="1418,278 1418,244"/>
+<polyline points="1447,278 1462,244"/>
+<polyline points="1306,266 1396,266"/>
+<polyline points="1440,322 1462,348"/>
+<polyline points="1410,322 1432,374"/>
+<polyline points="1530,452 1530,486"/>
+<polyline points="1576,452 1576,486"/>
+<polyline points="1630,452 1630,486"/>
+<polyline points="190,142 190,300"/>
+<polyline points="190,458 190,300"/>
+<polyline points="275,142 470,300"/>
+<polyline points="275,458 470,300"/>
+<polyline points="615,300 470,300"/>
+<polyline points="785,300 890,300"/>
+<polyline points="1025,300 890,300"/>
+<polyline points="1115,300 1205,300"/>
+<polyline points="1285,300 1205,300"/>
+<polyline points="295,120 800,120"/>
+<polyline points="1370,278 1370,120 800,120"/>
+<polyline points="295,480 800,480"/>
+<polyline points="1310,322 1310,480 800,480"/>
+<polyline points="230,502 230,580 800,580"/>
+<polyline points="1360,322 1360,580 800,580"/>
+<polyline points="1455,300 1580,300"/>
+<polyline points="1580,408 1580,300"/>
+<rect x="165" y="98" width="130" height="44"/>
+<rect x="165" y="458" width="130" height="44"/>
+<polygon points="130,300 190,269 250,300 190,331"/>
+<polygon points="402,300 470,269 538,300 470,331"/>
+<rect x="615" y="278" width="170" height="44"/>
+<polygon points="822,300 890,269 958,300 890,331"/>
+<rect x="1025" y="278" width="90" height="44"/>
+<polygon points="1160,300 1205,274 1250,300 1205,326"/>
+<rect x="1285" y="278" width="170" height="44"/>
+<polygon points="1512,300 1580,269 1648,300 1580,331"/>
+<rect x="1522" y="408" width="116" height="44"/>
+<polygon points="732,120 800,89 868,120 800,151"/>
+<polygon points="732,480 800,449 868,480 800,511"/>
+<polygon points="732,580 800,549 868,580 800,611"/>
+<circle cx="180" cy="64" r="6"/>
+<circle cx="230" cy="64" r="6"/>
+<circle cx="286" cy="64" r="6"/>
+<circle cx="256" cy="86" r="6" class="k"/>
+<circle cx="121" cy="469.5" r="6" class="k"/>
+<circle cx="121" cy="490.5" r="6"/>
+<circle cx="470" cy="235" r="6"/>
+<circle cx="625" cy="244" r="6" class="k"/>
+<circle cx="662" cy="244" r="6"/>
+<circle cx="714" cy="244" r="6"/>
+<circle cx="782" cy="244" r="6"/>
+<circle cx="1070" cy="244" r="6"/>
+<circle cx="1127" cy="316" r="6" class="k"/>
+<circle cx="1320" cy="244" r="6"/>
+<circle cx="1418" cy="244" r="6"/>
+<circle cx="1462" cy="244" r="6"/>
+<circle cx="1396" cy="266" r="6" class="k"/>
+<circle cx="1462" cy="348" r="6"/>
+<circle cx="1432" cy="374" r="6"/>
+<circle cx="1530" cy="486" r="6" class="k"/>
+<circle cx="1576" cy="486" r="6"/>
+<circle cx="1630" cy="486" r="6"/>
+<text x="230" y="125.6" font-size="16" text-anchor="middle">Torneo</text>
+<text x="230" y="485.6" font-size="16" text-anchor="middle">Squadra</text>
+<text x="190" y="304.9" font-size="14" text-anchor="middle">Iscrizione</text>
+<text x="470" y="304.9" font-size="14" text-anchor="middle">Rosa</text>
+<text x="700" y="305.6" font-size="16" text-anchor="middle">Giocatore</text>
+<text x="890" y="304.9" font-size="14" text-anchor="middle">Marcatura</text>
+<text x="1070" y="305.6" font-size="16" text-anchor="middle">Gol</text>
+<text x="1205" y="304.9" font-size="14" text-anchor="middle">G-P</text>
+<text x="1370" y="305.6" font-size="16" text-anchor="middle">Partita</text>
+<text x="1580" y="304.9" font-size="14" text-anchor="middle">Direzione</text>
+<text x="1580" y="435.6" font-size="16" text-anchor="middle">Arbitro</text>
+<text x="800" y="124.9" font-size="14" text-anchor="middle">Calendario</text>
+<text x="800" y="484.9" font-size="14" text-anchor="middle">Casa</text>
+<text x="800" y="584.9" font-size="14" text-anchor="middle">Ospite</text>
+<text x="180" y="51.5" font-size="13" text-anchor="middle">Nome</text>
+<text x="230" y="51.5" font-size="13" text-anchor="middle">Edizione</text>
+<text x="286" y="51.5" font-size="13" text-anchor="middle">Quota</text>
+<text x="109" y="474.1" font-size="13" text-anchor="end">Nome</text>
+<text x="109" y="495.1" font-size="13" text-anchor="end">ColoreMaglia</text>
+<text x="470" y="222.6" font-size="13" text-anchor="middle">NumeroMaglia</text>
+<text x="625" y="231.6" font-size="13" text-anchor="middle">CF</text>
+<text x="662" y="231.6" font-size="13" text-anchor="middle">Nome</text>
+<text x="714" y="231.6" font-size="13" text-anchor="middle">Cognome</text>
+<text x="782" y="231.6" font-size="13" text-anchor="middle">DataNascita</text>
+<text x="1070" y="231.6" font-size="13" text-anchor="middle">Minuto</text>
+<text x="1320" y="231.6" font-size="13" text-anchor="middle">Numero</text>
+<text x="1418" y="231.6" font-size="13" text-anchor="middle">Data</text>
+<text x="1462" y="231.6" font-size="13" text-anchor="middle">Campo</text>
+<text x="1474" y="352.6" font-size="13" text-anchor="start">GolCasa (0,1)</text>
+<text x="1444" y="378.6" font-size="13" text-anchor="start">GolOspite (0,1)</text>
+<text x="1530" y="508.6" font-size="13" text-anchor="middle">Codice</text>
+<text x="1576" y="508.6" font-size="13" text-anchor="middle">Nome</text>
+<text x="1630" y="508.6" font-size="13" text-anchor="middle">Cognome</text>
+<text x="168" y="160.6" font-size="13" text-anchor="middle">(0,N)</text>
+<text x="168" y="449.6" font-size="13" text-anchor="middle">(1,N)</text>
+<text x="315" y="158.6" font-size="13" text-anchor="middle">(0,N)</text>
+<text x="315" y="452.6" font-size="13" text-anchor="middle">(1,N)</text>
+<text x="591" y="293.6" font-size="13" text-anchor="middle">(1,N)</text>
+<text x="809" y="293.6" font-size="13" text-anchor="middle">(0,N)</text>
+<text x="995" y="293.6" font-size="13" text-anchor="middle">(1,1)</text>
+<text x="1149" y="278.6" font-size="13" text-anchor="middle">(1,1)</text>
+<text x="1265" y="293.6" font-size="13" text-anchor="middle">(0,N)</text>
+<text x="319" y="113.5" font-size="13" text-anchor="middle">(0,N)</text>
+<text x="1392" y="212.6" font-size="13" text-anchor="middle">(1,1)</text>
+<text x="319" y="473.6" font-size="13" text-anchor="middle">(0,N)</text>
+<text x="1290" y="340.6" font-size="13" text-anchor="middle">(1,1)</text>
+<text x="252" y="520.5" font-size="13" text-anchor="middle">(0,N)</text>
+<text x="1380" y="340.6" font-size="13" text-anchor="middle">(1,1)</text>
+<text x="1479" y="293.6" font-size="13" text-anchor="middle">(1,1)</text>
+<text x="1602" y="399.6" font-size="13" text-anchor="middle">(0,N)</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" font-family="Helvetica, Arial, sans-serif">
+<style>polyline{fill:none;stroke:#111;stroke-width:1.4}rect,polygon,circle{fill:#fff;stroke:#111;stroke-width:1.4}.k{fill:#111}text{fill:#111}</style>
+<rect width="900" height="400" style="fill:#F5F6FA;stroke:none"/>
+<polyline points="250,80 500,80 730,125"/>
+<polyline points="250,250 500,185 730,145"/>
+<polyline points="250,265 500,320 730,320"/>
+<polyline points="192,68 140,50"/>
+<polyline points="192,80 140,80"/>
+<polyline points="192,92 140,110"/>
+<polyline points="192,246 140,228"/>
+<polyline points="192,258 140,258"/>
+<polyline points="192,270 140,288"/>
+<polyline points="730,113 730,82"/>
+<polyline points="730,342 730,366"/>
+<rect x="192.0" y="58.0" width="116" height="44"/>
+<rect x="192.0" y="236.0" width="116" height="44"/>
+<polygon points="432.0,80 500,49.0 568.0,80 500,111.0"/>
+<polygon points="432.0,185 500,154.0 568.0,185 500,216.0"/>
+<rect x="672.0" y="113.0" width="116" height="44"/>
+<polygon points="432.0,320 500,289.0 568.0,320 500,351.0"/>
+<rect x="672.0" y="298.0" width="116" height="44"/>
+<circle cx="140" cy="50" r="6" class="k"/>
+<circle cx="140" cy="80" r="6"/>
+<circle cx="140" cy="110" r="6"/>
+<circle cx="140" cy="228" r="6" class="k"/>
+<circle cx="140" cy="258" r="6"/>
+<circle cx="140" cy="288" r="6"/>
+<circle cx="730" cy="82" r="6" class="k"/>
+<circle cx="730" cy="366" r="6" class="k"/>
+<text x="250" y="85.6" font-size="16" text-anchor="middle">Auto</text>
+<text x="250" y="263.6" font-size="16" text-anchor="middle">Camion</text>
+<text x="500" y="84.9" font-size="14" text-anchor="middle">Possesso A</text>
+<text x="500" y="189.9" font-size="14" text-anchor="middle">Possesso C</text>
+<text x="730" y="140.6" font-size="16" text-anchor="middle">Proprietario</text>
+<text x="500" y="324.9" font-size="14" text-anchor="middle">Assegnazione</text>
+<text x="730" y="325.6" font-size="16" text-anchor="middle">Deposito</text>
+<text x="128" y="54.5" font-size="13" text-anchor="end">Targa</text>
+<text x="128" y="84.5" font-size="13" text-anchor="end">Marca</text>
+<text x="128" y="114.5" font-size="13" text-anchor="end">NumPorte</text>
+<text x="128" y="232.6" font-size="13" text-anchor="end">Targa</text>
+<text x="128" y="262.6" font-size="13" text-anchor="end">Marca</text>
+<text x="128" y="292.6" font-size="13" text-anchor="end">Portata</text>
+<text x="730" y="69.5" font-size="13" text-anchor="middle">CF</text>
+<text x="730" y="388.6" font-size="13" text-anchor="middle">Codice</text>
+<text x="335" y="72.5" font-size="13" text-anchor="middle">(1,1)</text>
+<text x="345" y="212.6" font-size="13" text-anchor="middle">(1,1)</text>
+<text x="345" y="309.6" font-size="13" text-anchor="middle">(1,1)</text>
+<text x="640" y="96.5" font-size="13" text-anchor="middle">(0,N)</text>
+<text x="640" y="182.6" font-size="13" text-anchor="middle">(0,N)</text>
+<text x="642" y="312.6" font-size="13" text-anchor="middle">(0,N)</text>
+</svg>

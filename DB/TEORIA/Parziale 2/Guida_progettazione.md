@@ -2,7 +2,7 @@
 
 > Come affrontare l'esercizio **testo → schema ER → schema ristrutturato → schema relazionale**.
 > Niente teoria: solo il metodo, le regole di decisione e gli errori da evitare. Per gli esercizi da svolgere vedi [[Esercizi_progettazione]].
-> Riferimenti alle lezioni: [[07 - Progettazione Concettuale e Modello Entità-Relazione|07]] · [[08 - Generalizzazioni in E-R|08]] · [[09 - Progettazione Logica|09]]
+> Riferimenti alle lezioni: [[07 - Progettazione Concettuale e Modello Entità-Relazione|07]] · [[08 - Generalizzazioni in E-R|08]] · [[09 - Progettazione Logica|09]] · [[12 - Esercitazione di progettazione|12]]
 
 ---
 
@@ -198,21 +198,110 @@ Cerca: attributi calcolabili (totali, conteggi, età, risultati), associazioni c
 
 ### 3.2 Generalizzazioni — come scegliere
 
-```
-La generalizzazione è totale?
-├── NO (parziale) ──► figlie hanno poche cose proprie? ──► 1. ACCORPA LE FIGLIE NEL PADRE
-│                     figlie molto diverse fra loro? ───► 3. SOSTITUISCI CON ASSOCIAZIONI
-└── SÌ (totale) ───► padre "povero", figlie molto diverse dal padre? ──► 2. ACCORPA IL PADRE NELLE FIGLIE
-                     poche differenze? ───────────────────────────────► 1. ACCORPA LE FIGLIE NEL PADRE
-                     figlie molto diverse fra loro ma con molte
-                     associazioni del padre? ──────────────────────────► 3. SOSTITUISCI CON ASSOCIAZIONI
-```
+Nelle tabelle non esiste una "freccia padre-figlia", quindi la generalizzazione va **eliminata**. I modi sono **tre**; prima bisogna sapere di che tipo è.
 
-| Scelta | Come si fa | Da non dimenticare |
+#### A. Di che tipo è? Due domande indipendenti
+
+| Domanda | Sì | No |
 |---|---|---|
-| **1. Figlie nel padre** (la più usata) | Attributi delle figlie → padre con **(0,1)**; associazioni delle figlie → padre con minimo **0**; attributo **Tipo** | Valori di Tipo secondo t/p, e/s (es. p,e → {A, B, NULL}; t,s → {A, B, Entrambi}). Tipo è superfluo se il tipo si ricava già da un altro attributo |
-| **2. Padre nelle figlie** | Attributi del padre copiati in ogni figlia; ogni associazione del padre **sdoppiata** (una per figlia, binaria) | **Solo con generalizzazione totale**. Non trasformare l'associazione del padre in una ternaria |
-| **3. Sostituzione con associazioni** | Padre (0,1) — R — (1,1) figlia, per ogni figlia; figlie identificate dal padre | Vincolo esterno: con (t,e) "ogni padre partecipa a **esattamente una** associazione". Se il padre non ha chiave, aggiungine una artificiale |
+| Ogni elemento del padre sta in **almeno una** figlia? | **Totale (t)** | **Parziale (p)**: qualcuno resta fuori |
+| Un elemento può stare **in due figlie insieme**? | **Sovrapposta (s)** | **Esclusiva (e)** |
+
+| Tipo | Esempio | Perché |
+|---|---|---|
+| **(t,e)** | Contenuto → Film, Serie | È uno dei due, mai entrambi |
+| **(t,s)** | Occhiali → Da sole, Da vista | Almeno uno dei due; quelli da sole graduati sono entrambi |
+| **(p,e)** | Persona → Studente, Docente | Un tecnico non è nessuno dei due; si assume che nessuno sia entrambi |
+| **(p,s)** | Bevanda → Gassata, Alcolica | L'acqua naturale è fuori, lo spumante è entrambe |
+
+#### B. I tre modi, sullo stesso esempio
+
+Ogni **Veicolo** ha un Proprietario; è un'**Auto** o un **Camion** (t,e); ogni **Camion** è assegnato a un Deposito.
+
+![[ER-gen-partenza.svg|720]]
+
+> [!note]- Come si leggono gli schemi
+> **Rettangolo** = entità · **rombo** = associazione · **pallino vuoto** = attributo · **pallino pieno** = identificatore · **freccia** dalle figlie al padre = generalizzazione, con il tipo accanto.
+> Nel modo 3 il **trattino che taglia il ramo con il pallino pieno** indica l'identificazione esterna: Auto e Camion sono identificati dal Veicolo a cui sono collegati.
+
+##### Modo 1 — Figlie nel padre
+
+Resta **solo il padre**, che prende tutto.
+
+![[ER-gen-modo1.svg|720]]
+
+- VEICOLO(<u>Targa</u>, Marca, Proprietario, Tipo, NumPorte\*, Portata\*, Deposito\*)
+
+**Cosa cambia**
+- Si aggiunge **Tipo** ∈ {Auto, Camion} (superfluo solo se il tipo si ricava già da un altro attributo).
+- Gli attributi delle figlie diventano **(0,1)**.
+- Nelle associazioni delle figlie il minimo dal lato del padre scende a **0**: Assegnazione passa da (1,1) a (0,1).
+- **Vincoli**: NumPorte non nullo se e solo se Tipo = Auto; Portata e Deposito non nulli se e solo se Tipo = Camion.
+
+##### Modo 2 — Padre nelle figlie
+
+Il **padre sparisce**: ogni figlia ne copia attributi e associazioni.
+
+![[ER-gen-modo2.svg|720]]
+
+- AUTO(<u>Targa</u>, Marca, Proprietario, NumPorte)
+- CAMION(<u>Targa</u>, Marca, Proprietario, Portata, Deposito)
+
+**Cosa cambia**
+- L'associazione del padre **si sdoppia** in due binarie (non in una ternaria!). Dal lato di Proprietario il minimo scende a **0**: può avere solo auto o solo camion.
+- **Vincoli**: la stessa targa non sta in entrambe le tabelle (perché è esclusiva); ogni proprietario ha almeno un'auto o un camion.
+- Se è **parziale non si può fare**: una moto non avrebbe una tabella in cui stare.
+- Se è **sovrapposta** si può, ma i dati comuni si ripetono.
+
+##### Modo 3 — Associazioni al posto della generalizzazione
+
+Restano **tutte le entità**; ogni figlia è collegata al padre e identificata da esso.
+
+![[ER-gen-modo3.svg|720]]
+
+- VEICOLO(<u>Targa</u>, Marca, Proprietario)
+- AUTO(<u>Targa</u>, NumPorte) — FK: Targa → VEICOLO
+- CAMION(<u>Targa</u>, Portata, Deposito) — FK: Targa → VEICOLO
+
+**Cosa cambia**
+- Nessun NULL e nessun dato ripetuto, ma per leggere tutti i dati di un camion serve un **join**.
+- **Vincoli**: se è totale, ogni veicolo sta in **almeno una** figlia; se è esclusiva, in **al più una**. Con (t,e) diventano "esattamente una".
+- Se il padre non ha una chiave, aggiungine una artificiale.
+
+#### C. Quale scegliere
+
+> [!tip] Tre domande in ordine: fermati al primo sì
+> 1. Le figlie hanno **pochi** attributi e associazioni proprie? → **Modo 1**
+> 2. È **(t,e)**, le figlie sono **molto diverse** e il padre **non ha associazioni** proprie? → **Modo 2**
+> 3. In tutti gli altri casi → **Modo 3** (funziona con qualsiasi tipo: è il più sicuro nel dubbio)
+>
+> È una regola pratica: spesso più di un modo è accettabile, l'importante è **motivare**.
+
+| Tipo | Modo 1 — valori di Tipo | Modo 2 | Modo 3 |
+|---|---|---|---|
+| **(t,e)** | ✅ A, B | ✅ | ✅ |
+| **(t,s)** | ✅ A, B, Entrambi | ⚠️ dati ripetuti | ✅ |
+| **(p,e)** | ✅ A, B, NULL | ❌ | ✅ |
+| **(p,s)** | ✅ A, B, Entrambi, NULL | ❌ | ✅ |
+
+**Esempi dalle esercitazioni** ([[12 - Esercitazione di progettazione|lezione 12]])
+
+| Generalizzazione | Modo | Perché |
+|---|---|---|
+| Prodotto → Lavorato, Materia prima | **1** | L'unica differenza è il Colore |
+| Persona → Cliente, Regista | **2** | (t,e), figlie "fortemente disgiunte"; le associazioni sono tutte sulle figlie |
+| Soggetto → Persona, Azienda | **3** | Gli ordini si collegano al padre; fornitura e responsabile alle figlie |
+
+> [!question]- E se una persona può essere sia cliente sia regista?
+> È un'altra interpretazione, accettabile se **coerente**: nell'ER iniziale la generalizzazione va indicata come **(t,s)**, scrivendo l'interpretazione. A quel punto conviene il **modo 1**, perché il modo 2 ripeterebbe CF, nome e cognome di chi è entrambi:
+> - PERSONA(<u>CF</u>, Nome, Cognome, Tipo, Telefono\*, AnnoNascita\*), con Tipo ∈ {Cliente, Regista, Entrambi}.
+> - In Regia la cardinalità di Persona passa da (1,N) a **(0,N)**.
+> - Vincoli: Telefono non nullo se e solo se Tipo è Cliente o Entrambi; AnnoNascita non nullo se e solo se Tipo è Regista o Entrambi; noleggia solo chi è Cliente o Entrambi; dirige film solo chi è Regista o Entrambi, e ne dirige almeno uno.
+>
+> **Errore vero**: scrivere (t,e) e poi usare "Entrambi".
+
+> [!example] Cosa scrivere nel compito: tipo, modo con motivo, vincoli
+> Veicolo è (t,e). Accorpo le figlie nel padre perché hanno pochi attributi propri. Aggiungo Tipo ∈ {Auto, Camion}; NumPorte e Portata diventano (0,1), Veicolo–Assegnazione diventa (0,1). Vincoli: NumPorte non nullo se e solo se Tipo = Auto; Portata e Deposito non nulli se e solo se Tipo = Camion.
 
 ### 3.3 Attributi multivalore e composti
 - **Multivalore** → nuova **entità** + associazione: lato entità originale con la cardinalità dell'attributo (es. (1,N)); lato nuova entità (1,1) se il valore non è condiviso, (1,N)/(0,N) se può esserlo.
@@ -320,27 +409,7 @@ Altri vincoli: OraFine > OraInizio; …
 
 ### Passo 2 — Schema ER
 
-```mermaid
-flowchart LR
-    INS["Insegnante<br/>● CF · Nome · Cognome<br/>DataAssunzione · Telefono (1,N)"]
-    COR["Corso<br/>● Codice · Nome<br/>Strumento · Livello"]
-    ALL["Allievo<br/>● Tessera · Nome · Cognome<br/>DataNascita · Email (0,1)"]
-    MIN["Minorenne<br/>NomeGenitore · TelGenitore"]
-    ISC["Iscrizione<br/>Anno · Data<br/>● ⟨Allievo, Corso, Anno⟩"]
-    LEZ["Lezione<br/>Numero · Data · Ora<br/>● ⟨Numero, Corso⟩"]
-    AUL["Aula<br/>● Nome · Capienza"]
-    DOC{Docenza}
-    IA{I-A}
-    IC{I-C}
-    CAL{Calendario}
-    SVO{Svolgimento}
-    INS ---|"(0,N)"| DOC ---|"(1,1)"| COR
-    ALL ---|"(1,N)"| IA ---|"(1,1)"| ISC
-    ISC ---|"(1,1)"| IC ---|"(0,N)"| COR
-    LEZ ---|"(1,1)"| CAL ---|"(0,N)"| COR
-    LEZ ---|"(1,1)"| SVO ---|"(0,N)"| AUL
-    MIN -->|"sottoinsieme"| ALL
-```
+![[ER-musica.svg]]
 
 | Entità | Attributi | Chiave |
 |---|---|---|

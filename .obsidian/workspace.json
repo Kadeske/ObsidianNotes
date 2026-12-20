@@ -18,8 +18,37 @@
               "icon": "lucide-file-text",
               "title": "LIP_appunti_teoria_completi"
             }
+          },
+          {
+            "id": "4b131808f5341334",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DB/TEORIA/Parziale 2/Guida_progettazione.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guida_progettazione"
+            }
+          },
+          {
+            "id": "c7ed2ffa614faebc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DB/TEORIA/Parziale 2/12 - Esercitazione di progettazione.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "12 - Esercitazione di progettazione"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -169,16 +198,6 @@
             }
           },
           {
-            "id": "6b667f002aad471e",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
-          },
-          {
             "id": "6dbbe28388a51aff",
             "type": "leaf",
             "state": {
@@ -228,13 +247,23 @@
               "icon": "bot",
               "title": "Claudian"
             }
+          },
+          {
+            "id": "8bd27243e230b6c4",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 598.1061401367188
+    "width": 569.447021484375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -250,40 +279,42 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "ce9f2c883ad987c3",
+  "active": "4b131808f5341334",
   "lastOpenFiles": [
-    "DB/TEORIA/Parziale 2/pdf/12 - Esercitazione di progettazione.pdf",
+    "DB/TEORIA/Parziale 2/img/ER-veterinaria.svg",
+    "DB/TEORIA/Parziale 2/img/ER-palestre-ristrutturato.svg",
+    "DB/TEORIA/Parziale 2/img/ER-palestre-concettuale.svg",
+    "DB/TEORIA/Parziale 2/img/ER-musica.svg",
+    "DB/TEORIA/Parziale 2/img/ER-calcetto.svg",
+    "DB/TEORIA/Parziale 2/img/ER-biblioteche.svg",
+    "DB/TEORIA/Parziale 2/img/ER-gen-modo3.svg",
+    "DB/TEORIA/Parziale 2/img/ER-gen-modo2.svg",
+    "DB/TEORIA/Parziale 2/img/ER-gen-modo1.svg",
+    "DB/TEORIA/Parziale 2/img/ER-gen-partenza.svg",
+    "DB/TEORIA/00 - Indice Teoria.md",
+    "DB/TEORIA/Parziale 2/12 - Esercitazione di progettazione.md",
+    "DB/TEORIA/Parziale 2/Guida_progettazione.md",
+    "DB/TEORIA/Parziale 2/img/DB12-film-ristrutturato.png",
+    "DB/TEORIA/Parziale 2/Esercizi_progettazione.md",
+    "DB/TEORIA/Parziale 2/Esercizi_normalizzazione.md",
     "LIP/LIP_appunti_teoria_completi.pdf",
+    "DB/TEORIA/Parziale 2/pdf/12 - Esercitazione di progettazione.pdf",
     "DB/TEORIA/Parziale 2/Guida_normalizzazione.md",
     "DB/TEORIA/Parziale 2/pdf/11 - Esercitazione normalizzazione.pdf",
     "DB/TEORIA/Parziale 2/08 - Generalizzazioni in E-R.md",
     "DB/TEORIA/Parziale 2/sed0prePG",
     "DB/TEORIA/Parziale 2/Esempio_esame_progettazione_svolto.md",
     "DB/TEORIA/Parziale 2/09 - Progettazione Logica.md",
-    "DB/TEORIA/Parziale 2/Guida_progettazione.md",
     "DB/TEORIA/vecchi_esami/Esame_Totale_BD_22_06_23 (1).pdf",
     "DB/TEORIA/Parziale 2/Esempio_esame_progettazione_svolto.md.tmp.94078.f212306a9a8f",
     "DB/TEORIA/Parziale 2/07 - Progettazione Concettuale e Modello Entità-Relazione.md",
     "DB/TEORIA/Parziale 2/10 - Normalizzazione.md",
     "DB/TEORIA/Parziale 2/11 - Esercitazione normalizzazione.md",
-    "DB/TEORIA/Parziale 2/Esercizi_progettazione.md",
     "DB/TEORIA/Parziale 2/sed3LeaC0",
-    "DB/TEORIA/Parziale 2/Esercizi_normalizzazione.md",
     "DB/TEORIA/Parziale 2/Esercizi_normalizzazione.md.tmp.94078.05ce86269834",
     "DB/TEORIA/Parziale 2/Guida_normalizzazione.md.tmp.94078.1eec8d39c20b",
     "DB/TEORIA/Parziale 2/Esercizi_progettazione.md.tmp.94078.e289bb064f9f",
-    "DB/TEORIA/Parziale 2/Guida_progettazione.md.tmp.94078.592045c7cf1c",
     "DB/TEORIA/Parziale 1/01 - Introduzione al corso.md",
-    "DB/TEORIA/Parziale 2/img/DB07-attributi-chiave.png",
-    "DB/TEORIA/Parziale 2/img/DB10-procedura-bcnf.png",
-    "DB/TEORIA/Parziale 2/img/DB10-decomposizione.png",
-    "DB/TEORIA/Parziale 2/img/DB10-notazione.png",
-    "DB/TEORIA/Parziale 2/img/DB10-anomalie-intro.png",
-    "DB/TEORIA/Parziale 2/img/DB09-aste-ristrutturato.png",
-    "DB/TEORIA/Parziale 2/img/DB09-aste-er.png",
-    "DB/TEORIA/Parziale 2/img/DB09-chiave-lezione.png",
-    "DB/TEORIA/Parziale 2/img/DB09-chiave-automobile.png",
-    "DB/TEORIA/Parziale 2/img/DB09-sost-cliente-dopo.png",
     "IS_L/07 - Dimostrazioni richieste.md",
     "IS_L/00 - Indice.md",
     "IS_L/06 - Esercizi PK.md",
@@ -295,8 +326,6 @@
     "LIP/Lean/Lean - Guida rapida.md",
     "LIP/Lean/definizione e teoremi usati.md",
     "Istituzioni di Logica/00 - Indice.md",
-    "Istituzioni di Logica/02 - Semantica e conseguenza logica.md",
-    "Istituzioni di Logica/01 - Il calcolo HK (sintassi).md",
-    "Istituzioni di Logica/Lezioni (claude)/Lezione 1-Induzione, linguaggio proposizionale, semantica.md"
+    "Istituzioni di Logica/02 - Semantica e conseguenza logica.md"
   ]
 }
