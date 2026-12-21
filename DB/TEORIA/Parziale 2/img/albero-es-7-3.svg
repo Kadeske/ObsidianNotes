@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="438" viewBox="0 0 568 438" font-family="Helvetica, Arial, sans-serif">
+<style>rect.n{fill:#fff;stroke:#111;stroke-width:1.4}rect.ok{fill:#E7F5E7;stroke:#2E7D32;stroke-width:1.8}polyline{fill:none;stroke:#555;stroke-width:1.4}text{fill:#111}.nt{fill:#555}.bad{fill:#B3261E}.lab{fill:#1F4E9A;font-weight:bold}.ok2{fill:#2E7D32;font-weight:bold}.ko{fill:#B3261E;font-weight:bold}</style>
+<rect width="568" height="438" fill="#F5F6FA"/>
+<rect class="n" x="176" y="20" width="213" height="52" rx="6"/>
+<text x="190" y="44" font-size="15" xml:space="preserve">R(<tspan text-decoration="underline">A</tspan>, B, C, <tspan text-decoration="underline">D</tspan>, <tspan text-decoration="underline">E</tspan>, F, <tspan text-decoration="underline">G</tspan>)</text>
+<text x="190" y="62" font-size="12" class="bad">violano A → B, B → C, DE → F</text>
+<polyline points="282,72 282,124"/>
+<polyline points="282,98 78,98 78,124"/>
+<text x="290" y="92" font-size="13" class="lab">1. separo B → C</text>
+<rect class="ok" x="32" y="124" width="92" height="52" rx="6"/>
+<text x="46" y="148" font-size="15" xml:space="preserve">R1(<tspan text-decoration="underline">B</tspan>, C)</text>
+<text x="46" y="166" font-size="12" class="nt">chiave B</text>
+<rect class="n" x="188" y="124" width="188" height="52" rx="6"/>
+<text x="202" y="148" font-size="15" xml:space="preserve">R'(A, B, D, E, F, G)</text>
+<text x="202" y="166" font-size="12" class="bad">violano A → B, DE → F</text>
+<polyline points="282,176 282,228"/>
+<polyline points="282,202 78,202 78,228"/>
+<text x="290" y="196" font-size="13" class="lab">2. separo A → B</text>
+<rect class="ok" x="32" y="228" width="92" height="52" rx="6"/>
+<text x="46" y="252" font-size="15" xml:space="preserve">R2(<tspan text-decoration="underline">A</tspan>, B)</text>
+<text x="46" y="270" font-size="12" class="nt">chiave A</text>
+<rect class="n" x="196" y="228" width="172" height="52" rx="6"/>
+<text x="210" y="252" font-size="15" xml:space="preserve">R''(A, D, E, F, G)</text>
+<text x="210" y="270" font-size="12" class="bad">viola DE → F</text>
+<polyline points="282,280 282,332"/>
+<polyline points="282,306 78,306 78,332"/>
+<text x="290" y="300" font-size="13" class="lab">3. separo DE → F</text>
+<rect class="ok" x="20" y="332" width="116" height="52" rx="6"/>
+<text x="34" y="356" font-size="15" xml:space="preserve">R3(<tspan text-decoration="underline">D</tspan>, <tspan text-decoration="underline">E</tspan>, F)</text>
+<text x="34" y="374" font-size="12" class="nt">chiave D, E</text>
+<rect class="ok" x="212" y="332" width="140" height="52" rx="6"/>
+<text x="226" y="356" font-size="15" xml:space="preserve">R4(<tspan text-decoration="underline">A</tspan>, <tspan text-decoration="underline">D</tspan>, <tspan text-decoration="underline">E</tspan>, <tspan text-decoration="underline">G</tspan>)</text>
+<text x="226" y="374" font-size="12" class="nt">chiave A, D, E, G</text>
+<text x="20" y="414" font-size="14" class="ok2">B → C in R1, A → B in R2, DE → F in R3  →  dipendenze conservate ✓</text>
+</svg>

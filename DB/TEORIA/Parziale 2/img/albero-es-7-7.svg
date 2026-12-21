@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="478" viewBox="0 0 846 478" font-family="Helvetica, Arial, sans-serif">
+<style>rect.n{fill:#fff;stroke:#111;stroke-width:1.4}rect.ok{fill:#E7F5E7;stroke:#2E7D32;stroke-width:1.8}polyline{fill:none;stroke:#555;stroke-width:1.4}text{fill:#111}.nt{fill:#555}.bad{fill:#B3261E}.lab{fill:#1F4E9A;font-weight:bold}.ok2{fill:#2E7D32;font-weight:bold}.ko{fill:#B3261E;font-weight:bold}</style>
+<rect width="846" height="478" fill="#F5F6FA"/>
+<rect class="n" x="352" y="20" width="371" height="72" rx="6"/>
+<text x="366" y="44" font-size="15" xml:space="preserve">R(<tspan text-decoration="underline">Studente</tspan>, NomeStudente, <tspan text-decoration="underline">Corso</tspan>, Lingua,</text>
+<text x="366" y="64" font-size="15" xml:space="preserve">   Livello, Insegnante, Voto)</text>
+<text x="366" y="82" font-size="12" class="bad">violano Studente → …, Corso → …, Insegnante → Lingua</text>
+<polyline points="538,92 538,144"/>
+<polyline points="538,118 166,118 166,144"/>
+<text x="546" y="112" font-size="13" class="lab">1. separo Insegnante → Lingua</text>
+<rect class="ok" x="32" y="144" width="268" height="52" rx="6"/>
+<text x="46" y="168" font-size="15" xml:space="preserve">INSEGNANTI(<tspan text-decoration="underline">Insegnante</tspan>, Lingua)</text>
+<text x="46" y="186" font-size="12" class="nt">chiave Insegnante</text>
+<rect class="n" x="356" y="144" width="364" height="72" rx="6"/>
+<text x="370" y="168" font-size="15" xml:space="preserve">R'(Studente, NomeStudente, Corso, Livello,</text>
+<text x="370" y="188" font-size="15" xml:space="preserve">   Insegnante, Voto)</text>
+<text x="370" y="206" font-size="12" class="bad">violano Studente → …, Corso → Livello, Insegnante</text>
+<polyline points="538,216 538,268"/>
+<polyline points="538,242 166,242 166,268"/>
+<text x="546" y="236" font-size="13" class="lab">2. separo Corso → Livello, Insegnante</text>
+<rect class="ok" x="20" y="268" width="292" height="52" rx="6"/>
+<text x="34" y="292" font-size="15" xml:space="preserve">CORSI(<tspan text-decoration="underline">Corso</tspan>, Livello, Insegnante)</text>
+<text x="34" y="310" font-size="12" class="nt">chiave Corso</text>
+<rect class="n" x="364" y="268" width="348" height="52" rx="6"/>
+<text x="378" y="292" font-size="15" xml:space="preserve">R''(Studente, NomeStudente, Corso, Voto)</text>
+<text x="378" y="310" font-size="12" class="bad">viola Studente → NomeStudente</text>
+<polyline points="538,320 538,372"/>
+<polyline points="538,346 166,346 166,372"/>
+<text x="546" y="340" font-size="13" class="lab">3. separo Studente → NomeStudente</text>
+<rect class="ok" x="24" y="372" width="284" height="52" rx="6"/>
+<text x="38" y="396" font-size="15" xml:space="preserve">STUDENTI(<tspan text-decoration="underline">Studente</tspan>, NomeStudente)</text>
+<text x="38" y="414" font-size="12" class="nt">chiave Studente</text>
+<rect class="ok" x="416" y="372" width="244" height="52" rx="6"/>
+<text x="430" y="396" font-size="15" xml:space="preserve">VOTI(<tspan text-decoration="underline">Studente</tspan>, <tspan text-decoration="underline">Corso</tspan>, Voto)</text>
+<text x="430" y="414" font-size="12" class="nt">chiave Studente, Corso</text>
+<text x="20" y="454" font-size="14" class="ok2">Catena Corso → Insegnante → Lingua separata dal fondo  →  conservate ✓</text>
+</svg>

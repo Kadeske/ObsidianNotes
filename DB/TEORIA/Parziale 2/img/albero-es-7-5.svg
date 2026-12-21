@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="998" height="538" viewBox="0 0 998 538" font-family="Helvetica, Arial, sans-serif">
+<style>rect.n{fill:#fff;stroke:#111;stroke-width:1.4}rect.ok{fill:#E7F5E7;stroke:#2E7D32;stroke-width:1.8}polyline{fill:none;stroke:#555;stroke-width:1.4}text{fill:#111}.nt{fill:#555}.bad{fill:#B3261E}.lab{fill:#1F4E9A;font-weight:bold}.ok2{fill:#2E7D32;font-weight:bold}.ko{fill:#B3261E;font-weight:bold}</style>
+<rect width="998" height="538" fill="#F5F6FA"/>
+<rect class="n" x="424" y="20" width="424" height="92" rx="6"/>
+<text x="438" y="44" font-size="15" xml:space="preserve">R(<tspan text-decoration="underline">CodNoleggio</tspan>, CodCliente, NomeCliente,</text>
+<text x="438" y="64" font-size="15" xml:space="preserve">   Telefono, CodBici, Modello, Tariffa,</text>
+<text x="438" y="84" font-size="15" xml:space="preserve">   DataInizio, Ore)</text>
+<text x="438" y="102" font-size="12" class="bad">violano CodCliente → …, CodBici → Modello, Modello → Tariffa</text>
+<polyline points="636,112 636,164"/>
+<polyline points="636,138 202,138 202,164"/>
+<text x="644" y="132" font-size="13" class="lab">1. separo Modello → Tariffa</text>
+<rect class="ok" x="88" y="164" width="228" height="52" rx="6"/>
+<text x="102" y="188" font-size="15" xml:space="preserve">MODELLI(<tspan text-decoration="underline">Modello</tspan>, Tariffa)</text>
+<text x="102" y="206" font-size="12" class="nt">chiave Modello</text>
+<rect class="n" x="434" y="164" width="404" height="72" rx="6"/>
+<text x="448" y="188" font-size="15" xml:space="preserve">R'(CodNoleggio, CodCliente, NomeCliente,</text>
+<text x="448" y="208" font-size="15" xml:space="preserve">   Telefono, CodBici, Modello, DataInizio, Ore)</text>
+<text x="448" y="226" font-size="12" class="bad">violano CodCliente → …, CodBici → Modello</text>
+<polyline points="636,236 636,288"/>
+<polyline points="636,262 202,262 202,288"/>
+<text x="644" y="256" font-size="13" class="lab">2. separo CodBici → Modello</text>
+<rect class="ok" x="100" y="288" width="204" height="52" rx="6"/>
+<text x="114" y="312" font-size="15" xml:space="preserve">BICI(<tspan text-decoration="underline">CodBici</tspan>, Modello)</text>
+<text x="114" y="330" font-size="12" class="nt">chiave CodBici</text>
+<rect class="n" x="458" y="288" width="356" height="72" rx="6"/>
+<text x="472" y="312" font-size="15" xml:space="preserve">R''(CodNoleggio, CodCliente, NomeCliente,</text>
+<text x="472" y="332" font-size="15" xml:space="preserve">   Telefono, CodBici, DataInizio, Ore)</text>
+<text x="472" y="350" font-size="12" class="bad">viola CodCliente → NomeCliente, Telefono</text>
+<polyline points="636,360 636,412"/>
+<polyline points="636,386 202,386 202,412"/>
+<text x="644" y="380" font-size="13" class="lab">3. separo CodCliente → NomeCliente, Telefono</text>
+<rect class="ok" x="20" y="412" width="364" height="52" rx="6"/>
+<text x="34" y="436" font-size="15" xml:space="preserve">CLIENTI(<tspan text-decoration="underline">CodCliente</tspan>, NomeCliente, Telefono)</text>
+<text x="34" y="454" font-size="12" class="nt">chiave CodCliente</text>
+<rect class="ok" x="458" y="412" width="356" height="72" rx="6"/>
+<text x="472" y="436" font-size="15" xml:space="preserve">NOLEGGI(<tspan text-decoration="underline">CodNoleggio</tspan>, CodCliente, CodBici,</text>
+<text x="472" y="456" font-size="15" xml:space="preserve">   DataInizio, Ore)</text>
+<text x="472" y="474" font-size="12" class="nt">chiave CodNoleggio</text>
+<text x="20" y="514" font-size="14" class="ok2">Ogni FD sta in una foglia (la catena CodBici → Modello → Tariffa è separata dal fondo)  →  conservate ✓</text>
+</svg>

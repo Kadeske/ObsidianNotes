@@ -665,6 +665,10 @@ Per ogni relazione $R_i$ ottenuta:
 > - C → D è "a valle" di A → BC (C sta a destra di A → BC) → si separa **prima** C → D:
 >   1. $R_1(\underline{C}, D)$ e $R'(A, B, C, E)$; in R' vale A → BC (viola).
 >   2. $R_2(\underline{A}, B, C)$ e $R_3(\underline{A}, \underline{E})$.
+>
+> **Albero della decomposizione**
+> ![[albero-es-7-1.svg]]
+>
 > - **Risultato**: $R_1(\underline{C}, D)$, $R_2(\underline{A}, B, C)$, $R_3(\underline{A, E})$. Entrambe le FD sono conservate.
 > - Se si parte da A → BC si ottiene (A, B, C), (A, D), (A, E): è in BCNF, ma C → D non sta più in nessuna relazione.
 
@@ -678,6 +682,9 @@ Per ogni relazione $R_i$ ottenuta:
 > 1. D → E: $R_1(\underline{D}, E)$, resto $(A, B, C, D, F)$.
 > 2. C → D: $R_2(\underline{C}, D)$, resto $(A, B, C, F)$.
 > 3. AB → C: $R_3(\underline{A, B}, C)$, resto $R_4(\underline{A, B, F})$.
+>
+> **Albero della decomposizione**
+> ![[albero-es-7-2.svg]]
 >
 > **Risultato**: $R_1(\underline{D}, E)$, $R_2(\underline{C}, D)$, $R_3(\underline{A, B}, C)$, $R_4(\underline{A, B, F})$.
 
@@ -693,6 +700,9 @@ Per ogni relazione $R_i$ ottenuta:
 > 2. A → B: $R_2(\underline{A}, B)$, resto (A, D, E, F, G).
 > 3. DE → F: $R_3(\underline{D, E}, F)$, resto $R_4(\underline{A, D, E, G})$.
 >
+> **Albero della decomposizione**
+> ![[albero-es-7-3.svg]]
+>
 > **Risultato**: $R_1(\underline{B}, C)$, $R_2(\underline{A}, B)$, $R_3(\underline{D, E}, F)$, $R_4(\underline{A, D, E, G})$.
 
 > [!example] Esercizio 7.4 — Un caso in cui la BCNF "costa" una dipendenza (approfondimento)
@@ -705,6 +715,9 @@ Per ogni relazione $R_i$ ottenuta:
 > - AB → CD: lato sinistro chiave ✓. C → A: $C^+ = \{A, C\}$ → **viola**. **R non è in BCNF.**
 > - Decomposizione: $R_1(\underline{C}, A)$, $R_2(\underline{B, C}, D)$. È in BCNF e senza perdita, ma **AB → CD non è conservata** (A e B non stanno più nella stessa relazione).
 > - È il caso citato nella lezione 10: "in alcuni casi la BCNF non è raggiungibile" senza perdere dipendenze; si ripiega sulla **3NF** (che qui accetta R così com'è, perché A fa parte di una chiave).
+>
+> **Albero della decomposizione**
+> ![[albero-es-7-4.svg]]
 
 
 ### La scorciatoia per gli esercizi "da testo"
@@ -740,6 +753,9 @@ Per ogni relazione $R_i$ ottenuta:
 > 2. BICI(<u>CodBici</u>, Modello)
 > 3. CLIENTI(<u>CodCliente</u>, NomeCliente, Telefono)
 > 4. NOLEGGI(<u>CodNoleggio</u>, CodCliente, CodBici, DataInizio, Ore)
+>
+> **Albero della decomposizione**
+> ![[albero-es-7-5.svg]]
 
 > [!example] Esercizio 7.6 — Visite in un poliambulatorio
 > `R(Medico, NomeMedico, Specializzazione, Paziente, NomePaziente, Data, Ora, Ambulatorio, Diagnosi)`.
@@ -765,6 +781,9 @@ Per ogni relazione $R_i$ ottenuta:
 > - VISITE(<u>Medico</u>, <u>Data</u>, <u>Ora</u>, Paziente, Ambulatorio, Diagnosi), con UNIQUE (Ambulatorio, Data, Ora)
 >
 > In VISITE entrambe le FD rimaste hanno a sinistra una chiave → BCNF.
+>
+> **Albero della decomposizione**
+> ![[albero-es-7-6.svg]]
 
 > [!example] Esercizio 7.7 — Corsi di lingua (testo + tabella)
 > `R(Studente, NomeStudente, Corso, Lingua, Livello, Insegnante, Voto)`.
@@ -799,6 +818,9 @@ Per ogni relazione $R_i$ ottenuta:
 > 4. VOTI(<u>Studente</u>, <u>Corso</u>, Voto)
 >
 > Corso → Lingua si ricava da CORSI ⋈ INSEGNANTI.
+>
+> **Albero della decomposizione**
+> ![[albero-es-7-7.svg]]
 
 
 ---
@@ -865,6 +887,9 @@ Per ogni relazione $R_i$ ottenuta:
 
 > [!success]- Risposta
 > **Risposta: b.** $C^+ = \{C, D\}$: C non è superchiave. Decomposizione: (<u>C</u>, D), (<u>A, B</u>, C).
+>
+> **Albero della decomposizione**
+> ![[albero-es-8-5.svg]]
 
 
 ---

@@ -148,7 +148,8 @@ Nell'esame del 21 gennaio 2021 la normalizzazione chiedeva invece **quali insiem
 | **Lezioni** (da consultare) | [[07 - Progettazione Concettuale e Modello Entità-Relazione\|07 – Modello ER]] · [[08 - Generalizzazioni in E-R\|08 – Generalizzazioni]] · [[09 - Progettazione Logica\|09 – Progettazione logica]] | [[10 - Normalizzazione\|10 – Normalizzazione]] |
 | **Esercitazioni del prof** | [[12 - Esercitazione di progettazione]] | [[11 - Esercitazione normalizzazione]] |
 | **Esempio completo** | [[Esempio_esame_progettazione_svolto]] | [[Guida_normalizzazione#Modello di risposta completo\|Modello di risposta]] |
-| **Esercizi** | [[Esercizi_progettazione]] | Dentro [[Guida_normalizzazione]], dopo la spiegazione di ogni tipo |
+| **Esercizi ufficiali** (slide + esami, tutti insieme) | [[Esercizi_ufficiali#Parte A — Progettazione\|Esercizi ufficiali, parte A]] | [[Esercizi_ufficiali#Parte B — Normalizzazione\|Esercizi ufficiali, parte B]] |
+| **Esercizi** in più | [[Esercizi_progettazione]] | Dentro [[Guida_normalizzazione]], dopo la spiegazione di ogni tipo |
 | **Esame vero** | [[Esami_passati_DB#Esercizio (11 punti) — Database "Lezioni"\|Database "Lezioni"]] | [[Esami_passati_DB#Esame totale del 22 giugno 2023\|22/06/2023]] · [[Esami_passati_DB#Appello del 21 gennaio 2021\|21/01/2021]] |
 
 In [[Esami_passati_DB]] il simbolo 🔜 segna proprio gli argomenti di questo parziale.
