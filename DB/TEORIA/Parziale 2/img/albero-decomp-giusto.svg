@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" font-family="Helvetica, Arial, sans-serif">
+<style>rect.n{fill:#fff;stroke:#111;stroke-width:1.4}rect.ok{fill:#E7F5E7;stroke:#2E7D32;stroke-width:1.8}polyline{fill:none;stroke:#555;stroke-width:1.4}text{fill:#111}.nt{fill:#555}.bad{fill:#B3261E}.lab{fill:#1F4E9A;font-weight:bold}.ok2{fill:#2E7D32;font-weight:bold}.ko{fill:#B3261E;font-weight:bold}</style>
+<rect width="760" height="370" fill="#F5F6FA"/>
+<rect class="n" x="265.0" y="13.0" width="230" height="54" rx="6"/>
+<text x="380" y="32" font-size="15" text-anchor="middle">R(<tspan text-decoration="underline">A</tspan>, B, C, D, <tspan text-decoration="underline">E</tspan>)</text>
+<text x="380" y="55" font-size="12" text-anchor="middle" class="nt bad">violano A → BC e C → D</text>
+<rect class="ok" x="95.0" y="123.0" width="190" height="54" rx="6"/>
+<text x="190" y="142" font-size="15" text-anchor="middle">R1(<tspan text-decoration="underline">C</tspan>, D)</text>
+<text x="190" y="165" font-size="12" text-anchor="middle" class="nt">chiave C</text>
+<rect class="n" x="430.0" y="123.0" width="210" height="54" rx="6"/>
+<text x="535" y="142" font-size="15" text-anchor="middle">R'(A, B, C, E)</text>
+<text x="535" y="165" font-size="12" text-anchor="middle" class="nt bad">viola ancora A → BC</text>
+<polyline points="380,67.0 380,95.0"/>
+<polyline points="190,123.0 190,95.0 535,95.0 535,123.0"/>
+<text x="388" y="88.0" font-size="13" class="lab">1. separo C → D</text>
+<rect class="ok" x="325.0" y="238.0" width="190" height="54" rx="6"/>
+<text x="420" y="257" font-size="15" text-anchor="middle">R2(<tspan text-decoration="underline">A</tspan>, B, C)</text>
+<text x="420" y="280" font-size="12" text-anchor="middle" class="nt">chiave A</text>
+<rect class="ok" x="545.0" y="238.0" width="190" height="54" rx="6"/>
+<text x="640" y="257" font-size="15" text-anchor="middle">R3(<tspan text-decoration="underline">A</tspan>, <tspan text-decoration="underline">E</tspan>)</text>
+<text x="640" y="280" font-size="12" text-anchor="middle" class="nt">chiave A, E</text>
+<polyline points="535,177.0 535,207.5"/>
+<polyline points="420,238.0 420,207.5 640,207.5 640,238.0"/>
+<text x="543" y="200.5" font-size="13" class="lab">2. separo A → BC</text>
+<text x="380.0" y="335" font-size="14" text-anchor="middle" class="ok2">Foglie (in verde) = risultato.  A → BC sta in R2,  C → D sta in R1  →  dipendenze conservate ✓</text>
+</svg>

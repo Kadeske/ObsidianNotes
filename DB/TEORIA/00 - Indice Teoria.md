@@ -148,7 +148,7 @@ Nell'esame del 21 gennaio 2021 la normalizzazione chiedeva invece **quali insiem
 | **Lezioni** (da consultare) | [[07 - Progettazione Concettuale e Modello Entità-Relazione\|07 – Modello ER]] · [[08 - Generalizzazioni in E-R\|08 – Generalizzazioni]] · [[09 - Progettazione Logica\|09 – Progettazione logica]] | [[10 - Normalizzazione\|10 – Normalizzazione]] |
 | **Esercitazioni del prof** | [[12 - Esercitazione di progettazione]] | [[11 - Esercitazione normalizzazione]] |
 | **Esempio completo** | [[Esempio_esame_progettazione_svolto]] | [[Guida_normalizzazione#Modello di risposta completo\|Modello di risposta]] |
-| **Esercizi** | [[Esercizi_progettazione]] | [[Esercizi_normalizzazione]] |
+| **Esercizi** | [[Esercizi_progettazione]] | Dentro [[Guida_normalizzazione]], dopo la spiegazione di ogni tipo |
 | **Esame vero** | [[Esami_passati_DB#Esercizio (11 punti) — Database "Lezioni"\|Database "Lezioni"]] | [[Esami_passati_DB#Esame totale del 22 giugno 2023\|22/06/2023]] · [[Esami_passati_DB#Appello del 21 gennaio 2021\|21/01/2021]] |
 
 In [[Esami_passati_DB]] il simbolo 🔜 segna proprio gli argomenti di questo parziale.
@@ -166,9 +166,9 @@ Qui la teoria serve solo a risolvere gli esercizi: parti dalle **guide** e torna
 6. Se le generalizzazioni ti bloccano: [[Guida_progettazione#3.2 Generalizzazioni — come scegliere|Guida, sezione 3.2]].
 
 **Normalizzazione** (meccanica: si impara con la ripetizione)
-1. Leggi il memo delle sigle e il ripasso all'inizio di [[Guida_normalizzazione]].
+1. Leggi il memo delle sigle e il ripasso all'inizio di [[Guida_normalizzazione]], la guida che contiene anche gli esercizi.
 2. Impara bene la **chiusura**: serve in quasi ogni esercizio.
-3. Fai [[Esercizi_normalizzazione]] in ordine, dalla parte A alla F.
+3. Per ogni tipo di esercizio, dalla sezione 2 alla 8: leggi la spiegazione, segui l'esempio svolto, poi fai gli esercizi della sezione.
 4. Rifai la [[11 - Esercitazione normalizzazione|lezione 11]] senza guardare le soluzioni.
 
 **Simulazione finale:** l'esercizio "Lezioni" del 2023 in **1 ora** (nel 2023 c'erano 10 minuti in più), poi l'esercizio BCNF dello stesso esame e uno sulle chiavi ([[Esami_passati_DB#Appello del 21 gennaio 2021|21/01/2021]]) in **20 minuti**. **Non leggerne prima la soluzione**: è l'unica traccia d'esame completa di progettazione che hai.

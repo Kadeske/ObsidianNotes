@@ -31,7 +31,12 @@
 > $R(A, B, C, D, E, F, G, H)$ con FD:
 > BC → EH · G → A · GH → BD · DF → E · F → G · FH → C · CH → G
 >
+> **Domanda**: quali delle seguenti dipendenze funzionali sono **sicuramente soddisfatte**: { BC → ADH }, { BGH → CD }? Dimostrarlo.
+>
+> **Da dove si parte**: dal lato **sinistro** della dipendenza da verificare. Per BC → ADH si calcola $\{BC\}^+$ e si controlla se contiene A, D, H; per BGH → CD si calcola $\{BGH\}^+$ e si controlla se contiene C, D.
+>
 > **$\{BC\}^+$**
+> 
 > | Passo | FD | Insieme |
 > |---|---|---|
 > | 0 | — | {B, C} |
@@ -49,6 +54,8 @@
 > [!example]- Esercizio 2 — { A → BD }? { BD → ACE }?
 > $R(A, B, C, D, E, F, G, H)$ con FD:
 > E → BD · F → E · D → EC · A → C · AC → FG · H → A
+>
+> **Domanda**: quali delle seguenti dipendenze funzionali sono **sicuramente soddisfatte**: { A → BD }, { BD → ACE }? Dimostrarlo.
 >
 > **$\{A\}^+$**: A → C; AC → FG; F → E; E → BD → **{A, B, C, D, E, F, G}**. Comprende BD → **A → BD è soddisfatta**.
 >
