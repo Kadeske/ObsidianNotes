@@ -150,6 +150,7 @@ Nell'esame del 21 gennaio 2021 la normalizzazione chiedeva invece **quali insiem
 | **Esempio completo** | [[Esempio_esame_progettazione_svolto]] | [[Guida_normalizzazione#Modello di risposta completo\|Modello di risposta]] |
 | **Esercizi ufficiali** (slide + esami, tutti insieme) | [[Esercizi_ufficiali#Parte A — Progettazione\|Esercizi ufficiali, parte A]] | [[Esercizi_ufficiali#Parte B — Normalizzazione\|Esercizi ufficiali, parte B]] |
 | **Esercizi** in più | [[Esercizi_progettazione]] | Dentro [[Guida_normalizzazione]], dopo la spiegazione di ogni tipo |
+| **Ripasso pre-esame** (2 simulazioni a tempo) | [[Ripasso_pre_esame#Simulazione 1 — 80 minuti\|Simulazione 1]] · [[Ripasso_pre_esame#Simulazione 2 — 80 minuti\|Simulazione 2]] | Stesse simulazioni, parte di normalizzazione |
 | **Esame vero** | [[Esami_passati_DB#Esercizio (11 punti) — Database "Lezioni"\|Database "Lezioni"]] | [[Esami_passati_DB#Esame totale del 22 giugno 2023\|22/06/2023]] · [[Esami_passati_DB#Appello del 21 gennaio 2021\|21/01/2021]] |
 
 In [[Esami_passati_DB]] il simbolo 🔜 segna proprio gli argomenti di questo parziale.
